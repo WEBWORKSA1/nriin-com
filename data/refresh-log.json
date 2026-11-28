@@ -1,5 +1,5 @@
 {
- "started": "2026-11-28T08:06:29.823Z",
+ "started": "2026-11-28T20:21:19.890Z",
  "feeds": [
   {
    "q": "NRI investment India",
@@ -35,7 +35,7 @@
   },
   {
    "q": "NRE NRO account rules",
-   "n": 11
+   "n": 10
   },
   {
    "q": "RBI NRI deposit",
@@ -47,7 +47,7 @@
   },
   {
    "q": "NRI stock market portfolio investment scheme",
-   "n": 15
+   "n": 11
   },
   {
    "q": "PFIC Indian mutual funds",
@@ -55,7 +55,7 @@
   },
   {
    "q": "NRI USA India investment",
-   "n": 5
+   "n": 10
   },
   {
    "q": "NRI Canada India investment",
@@ -75,7 +75,7 @@
   },
   {
    "q": "NRI remittance rupee",
-   "n": 9
+   "n": 10
   },
   {
    "rss": "SEBI",
@@ -117,13 +117,11 @@
    "yt": "Repatriation and Form 15CA/15CB"
   }
  ],
- "errors": [
-  "watch quant: This operation was aborted"
- ],
- "news": 136,
- "videos": 59,
+ "errors": [],
+ "news": 138,
+ "videos": 62,
  "fx": 92.9761,
- "watch": 10,
+ "watch": 11,
  "brief": "extractive",
- "finished": "2026-11-28T08:08:32.756Z"
+ "finished": "2026-11-28T20:23:05.682Z"
 }

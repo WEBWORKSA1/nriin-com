@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T08:07:44.452Z",
+ "updated": "2026-11-28T20:22:34.298Z",
  "topics": [
   [
    "NRI mutual fund KYC",
@@ -36,6 +36,30 @@
  ],
  "items": [
   {
+   "id": "GVMg16inDfs",
+   "title": "NRI Demat Account എങ്ങനെ Open ചെയ്യാം? | Step-by-Step Malayalam",
+   "channel": "Afi Cherian",
+   "date": "2026-11-28T20:22:19.875Z",
+   "topic": "Opening an NRI demat account",
+   "via": "search"
+  },
+  {
+   "id": "8g4ohHRAZS4",
+   "title": "NRE vs NRO Account | Full Comparison in Tamil | Tax, Transfer & Benefits",
+   "channel": "Market Tracker",
+   "date": "2026-11-28T20:22:17.714Z",
+   "topic": "NRE vs NRO account",
+   "via": "search"
+  },
+  {
+   "id": "9kBopVap_E4",
+   "title": "NRI KYC Without Visiting India | SEBI Digital KYC for NRI & OCI from Dec 3, 2026",
+   "channel": "NRI Taxs",
+   "date": "2026-11-28T20:22:15.609Z",
+   "topic": "NRI mutual fund KYC",
+   "via": "search"
+  },
+  {
    "id": "OmOkIBtcNhI",
    "title": "How NRIs Can Transfer Money From India to the US: RBI Rules, Taxes & Documents Explained",
    "channel": "NBT Tech-Ed",
@@ -64,7 +88,7 @@
    "title": "NRIs: KYC Finally Made Easy! OCI Penalty Waived + 3 BIG Updates",
    "channel": "NRI Money Clinic",
    "date": "2026-11-27T21:29:21.519Z",
-   "topic": "OCI card and investing",
+   "topic": "NRI mutual fund KYC",
    "via": "search"
   },
   {
@@ -292,14 +316,6 @@
    "via": "search"
   },
   {
-   "id": "yE_-5KeHrVM",
-   "title": "Form 145 and form 146 for NRI remittances: What changed from 15CA and 15CB?",
-   "channel": "Cross Border Tax Desk",
-   "date": "2026-11-25T18:00:46.662Z",
-   "topic": "Repatriation and Form 15CA/15CB",
-   "via": "search"
-  },
-  {
    "id": "KLab2jbspKM",
    "title": "NRI Investing & Repatriation 2026 | NRE vs NRO, FEMA, Property TDS & Tax Explained",
    "channel": "PROFIT FROM IT",
@@ -311,6 +327,14 @@
    "id": "va7VD_RjrwE",
    "title": "NRI Repatriation: Why Your Money Gets Stuck & How to Fix It",
    "channel": "FinNiki",
+   "date": "2026-11-25T18:00:46.662Z",
+   "topic": "Repatriation and Form 15CA/15CB",
+   "via": "search"
+  },
+  {
+   "id": "yE_-5KeHrVM",
+   "title": "Form 145 and form 146 for NRI remittances: What changed from 15CA and 15CB?",
+   "channel": "Cross Border Tax Desk",
    "date": "2026-11-25T18:00:46.662Z",
    "topic": "Repatriation and Form 15CA/15CB",
    "via": "search"
@@ -332,14 +356,6 @@
    "via": "search"
   },
   {
-   "id": "1XZ-Pr2y11Q",
-   "title": "Should OCI Holders File Income Tax Return in India? | OCI Tax Rules Explained 2026",
-   "channel": "Visament",
-   "date": "2026-11-25T18:00:43.982Z",
-   "topic": "OCI card and investing",
-   "via": "search"
-  },
-  {
    "id": "mlAIZv-0r0o",
    "title": "Drawbacks Of Living In India On OCI| Indians In The U.S.",
    "channel": "TimesXP",
@@ -348,9 +364,25 @@
    "via": "search"
   },
   {
+   "id": "1XZ-Pr2y11Q",
+   "title": "Should OCI Holders File Income Tax Return in India? | OCI Tax Rules Explained 2026",
+   "channel": "Visament",
+   "date": "2026-11-25T18:00:43.982Z",
+   "topic": "OCI card and investing",
+   "via": "search"
+  },
+  {
    "id": "1PqgWyAmA-8",
    "title": "GIFT City Is Changing How NRIs Invest in India Forever",
    "channel": "Belong - GIFT City investments app",
+   "date": "2026-11-25T18:00:41.043Z",
+   "topic": "GIFT City for NRIs",
+   "via": "search"
+  },
+  {
+   "id": "CLc29Nadvpk",
+   "title": "GIFT City for NRIs: The Truth About Dollars, Taxes & Retirement",
+   "channel": "NRI Money Clinic",
    "date": "2026-11-25T18:00:41.043Z",
    "topic": "GIFT City for NRIs",
    "via": "search"
@@ -372,14 +404,6 @@
    "via": "search"
   },
   {
-   "id": "CLc29Nadvpk",
-   "title": "GIFT City for NRIs: The Truth About Dollars, Taxes & Retirement",
-   "channel": "NRI Money Clinic",
-   "date": "2026-11-25T18:00:41.043Z",
-   "topic": "GIFT City for NRIs",
-   "via": "search"
-  },
-  {
    "id": "8BRkqMBK4wg",
    "title": "Double Tax for NRIs? DTAA Explained (2026)",
    "channel": "FinNiki",
@@ -396,14 +420,6 @@
    "via": "search"
   },
   {
-   "id": "NQ6hbFs31cY",
-   "title": "Zero Capital Gains Tax for NRIs? | NRI taxation in India",
-   "channel": "TaxBuddy",
-   "date": "2026-11-25T18:00:38.020Z",
-   "topic": "NRI capital gains tax",
-   "via": "search"
-  },
-  {
    "id": "OQng0xhlRok",
    "title": "NRI Selling Property in India in 2026? Follow These Essential Steps to Avoid Tax Trouble!",
    "channel": "AKT Associates- The NRI Tax Desk",
@@ -412,9 +428,17 @@
    "via": "search"
   },
   {
-   "id": "t9IT5j9LJbM",
-   "title": "Zerodha NRI Account Opening தெளிவான விளக்கம்..! | Tamil support | Doorstep Help !!? | February-2026",
-   "channel": "Brokerage Free - Investments",
+   "id": "NQ6hbFs31cY",
+   "title": "Zero Capital Gains Tax for NRIs? | NRI taxation in India",
+   "channel": "TaxBuddy",
+   "date": "2026-11-25T18:00:38.020Z",
+   "topic": "NRI capital gains tax",
+   "via": "search"
+  },
+  {
+   "id": "UrJ1QQcZBUs",
+   "title": "Your Demat Account Is Illegal If You’re an NRI? | FEMA Rules Explained",
+   "channel": "FEMA Consultant",
    "date": "2026-11-25T18:00:33.783Z",
    "topic": "Opening an NRI demat account",
    "via": "search"
@@ -428,17 +452,17 @@
    "via": "search"
   },
   {
-   "id": "U8yOc9-oA3I",
-   "title": "Latest updates on investing and trading in India for NRIs",
-   "channel": "Zerodha",
+   "id": "t9IT5j9LJbM",
+   "title": "Zerodha NRI Account Opening தெளிவான விளக்கம்..! | Tamil support | Doorstep Help !!? | February-2026",
+   "channel": "Brokerage Free - Investments",
    "date": "2026-11-25T18:00:33.783Z",
    "topic": "Opening an NRI demat account",
    "via": "search"
   },
   {
-   "id": "UrJ1QQcZBUs",
-   "title": "Your Demat Account Is Illegal If You’re an NRI? | FEMA Rules Explained",
-   "channel": "FEMA Consultant",
+   "id": "U8yOc9-oA3I",
+   "title": "Latest updates on investing and trading in India for NRIs",
+   "channel": "Zerodha",
    "date": "2026-11-25T18:00:33.783Z",
    "topic": "Opening an NRI demat account",
    "via": "search"
@@ -476,22 +500,6 @@
    "via": "search"
   },
   {
-   "id": "A5n4JCd-ljE",
-   "title": "Mutual Fund KYC For NRIs | Mutual Fund KYC Update Online| How to Complete KYC Online |  NRI Guide",
-   "channel": "NRI Taxs",
-   "date": "2026-11-25T18:00:29.655Z",
-   "topic": "NRI mutual fund KYC",
-   "via": "search"
-  },
-  {
-   "id": "bpEo471Covw",
-   "title": "Your KYC Is Probably Expiring (And How to Fix It)",
-   "channel": "NRI Money Clinic",
-   "date": "2026-11-25T18:00:29.655Z",
-   "topic": "NRI mutual fund KYC",
-   "via": "search"
-  },
-  {
    "id": "YfmmGmLZt7g",
    "title": "KYC for NRI & OCI Mutual Fund Investments: Process, Documents & Change Status 2026 #kyc #mutualfunds",
    "channel": "HelpOci",
@@ -500,9 +508,9 @@
    "via": "search"
   },
   {
-   "id": "YEY5YavESq4",
-   "title": "SEBI’s New KYC Rule for NRIs: Complete KYC From Abroad (From Dec 3, 2026)",
-   "channel": "SaveTaxs | NRI Tax Consultant",
+   "id": "bpEo471Covw",
+   "title": "Your KYC Is Probably Expiring (And How to Fix It)",
+   "channel": "NRI Money Clinic",
    "date": "2026-11-25T18:00:29.655Z",
    "topic": "NRI mutual fund KYC",
    "via": "search"

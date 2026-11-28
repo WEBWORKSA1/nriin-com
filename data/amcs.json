@@ -236,13 +236,13 @@
   "tata": {
    "checked": "2026-11-28",
    "ok": true,
-   "hash": "05d71c066b7e",
+   "hash": "d135fe340062",
    "mentions": 4,
    "changed": "2026-11-28"
   },
   "quant": {
    "checked": "2026-11-28",
-   "ok": false,
+   "ok": true,
    "hash": "64d563dbe359",
    "mentions": 4,
    "error": "This operation was aborted"
