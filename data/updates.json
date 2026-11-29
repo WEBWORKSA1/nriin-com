@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-28T20:22:14.975Z",
- "count": 138,
+ "updated": "2026-11-29T07:45:19.301Z",
+ "count": 139,
  "items": [
   {
    "title": "SEBI Order for Compliance – General Remittance Order dated 27.11.2026 in Recovery Certificate No. 2862 of 2020 issued against Rohini Popatlal Parikh in the matter of Kushal Tradelink Ltd.",
    "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/sebi-order-for-compliance-general-remittance-order-dated-27-11-2026-in-recovery-certificate-no-2862-of-2020-issued-against-rohini-popatlal-parikh-in-the-matter-of-kushal-tradelink-ltd-_105970.html",
-   "date": "2026-11-28T20:22:13.913Z",
+   "date": "2026-11-29T07:45:19.083Z",
    "source": "SEBI",
    "tags": [
     "regulator",
@@ -17,7 +17,7 @@
   {
    "title": "SEBI Order for Compliance - General Remittance Order dated 26.11.2026 in Recovery Certificate No. 520 of 2014 issued against Suresh Hanswal in the matter of synchronized Trading by connected persons",
    "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/sebi-order-for-compliance-general-remittance-order-dated-26-11-2026-in-recovery-certificate-no-520-of-2014-issued-against-suresh-hanswal-in-the-matter-of-synchronized-trading-by-connected-persons_105991.html",
-   "date": "2026-11-28T20:22:13.913Z",
+   "date": "2026-11-29T07:45:19.083Z",
    "source": "SEBI",
    "tags": [
     "regulator",
@@ -29,7 +29,7 @@
   {
    "title": "Simplification of client on-boarding and rationalisation of risk management framework at KYC Registration Agencies",
    "url": "https://www.sebi.gov.in/legal/circulars/nov-2026/simplification-of-client-on-boarding-and-rationalisation-of-risk-management-framework-at-kyc-registration-agencies_105839.html",
-   "date": "2026-11-28T20:22:13.913Z",
+   "date": "2026-11-29T07:45:19.083Z",
    "source": "SEBI",
    "tags": [
     "regulator",
@@ -58,8 +58,9 @@
    "tags": [
     "regulator",
     "oci",
-    "stocks",
-    "tax"
+    "tax",
+    "banking",
+    "stocks"
    ],
    "via": "gnews",
    "id": "a3244c8229e2be87"
@@ -70,10 +71,10 @@
    "date": "2026-11-27T22:23:16.000Z",
    "source": "AsiaTechDaily",
    "tags": [
+    "mf",
     "gift",
     "us",
-    "canada",
-    "mf"
+    "canada"
    ],
    "via": "gnews",
    "id": "3862b18474c68fa9"
@@ -252,7 +253,7 @@
   },
   {
    "title": "NRIs buying property in India? New court ruling offers home loan safeguard",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeFcwWHk2cmZjZkZNU0lNVXg3TzJJc1k3ZmtiU1VaWUc0QTJhNi1VQkFoV1owcDgyM2xXaWJDZ1JxTDNNX1h4bkd5ajJNTzA2bVg2cjJCUDhnQ2lUZTh1ZXNJNDR0NVZHUGJnLXV5RnBsdm54Vkk3Z3pFWGRFRDFxWWwycU1EX0k2NjFYUXhhVEpMM2RuUVQ2M3ZzSDFrNjF2a05MZlZhcWJzZ3BibzBseUpfcEFteldmdGJIRGppaTlrZw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeFcwWHk2cmZjZkZNU0lNVXg3TzJJc1k3ZmtiU1VaWUc0QTJhNi1VQkFoV1owcDgyM2xXaWJDZ1JxTDNNX1h4bkd5ajJNTzA2bVg2cjJCUDhnQ2lUZTh1ZXNJNDR0NVZHUGJnLXV5RnBsdm54Vkk3Z3pFWGRFRDFxWWwycU1EX0k2NjFYUXhhVEpMM2RuUVQ2M3ZzSDFrNjF2a05MZlZhcWJzZ3BibzBseUpfcEFteldmdGJIRGppaTlrZ9IB1AFBVV95cUxPNWFaS0d6T01rTm1jT2Q1by0yZG82Uk5OUy0xbVlHTm90aVlrdF8yLUdtWUZBTXdob1BoRmNGVUoyT2ZVNVVPbmhKV3B0ampmMTlmY1E3bG5lY3paRTZaaV9odXMyQWZZTFptMDl2SXRIcUQ4Tm1waV9NcWhZZmdQWWl6T1ZMLUEtMmFFQnhXbWtCeXJ6dHVDdGtCbkZwR0hTQWd0ZzBrUTBaRnZ5Wk1XVF9QSzZWdW4tV1FmbVQ4ME50aEVWUFVTeFBmeHp1QTBDM1dfag?oc=5",
    "date": "2026-11-26T02:06:00.000Z",
    "source": "Gulf News",
    "tags": [
@@ -273,6 +274,19 @@
    ],
    "via": "gnews",
    "id": "15c0a1140e1b4040"
+  },
+  {
+   "title": "SEBI simplifies KYC norms to ease investor onboarding, relaxes mobile number verification requirements",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSUVoR2x2X2lDdXRDd0dDdllaZVdsVkZoYmdqVjhxVlB2UFYtTXpWOTMtRHZWc3dlMi10ZEREQlpKMHNGLVkxVGh1RENpRnBXaXlWQmU2S05VYS13VkVsc09Ud1YzeEVEbFJYOUJlY2NIWG1WdDlQNzc1Rzl4VVZQRE1GS05xTGFqZVhHcWo0T3VqUF82S2lFNk1fRDhxSmE4LWlOMlpaSU0taDF3a0YyYzVyc1ZHY3Yzc3ZId2RYWTV3eVEtUGt5bzB1ZVpMNUFXcnRyYm1tZVZub1k?oc=5",
+   "date": "2026-11-25T19:12:00.000Z",
+   "source": "India's News.Net",
+   "tags": [
+    "oci",
+    "kyc",
+    "regulator"
+   ],
+   "via": "gnews",
+   "id": "5e94880879da0b54"
   },
   {
    "title": "Nirmala Sitharaman reviews RBI swap schemes, urges banks to step up NRI outreach",
@@ -318,6 +332,7 @@
    "date": "2026-11-25T15:40:48.000Z",
    "source": "Business Standard",
    "tags": [
+    "tax",
     "banking"
    ],
    "via": "gnews",
@@ -336,8 +351,8 @@
    "id": "f49cea483f0e206c"
   },
   {
-   "title": "NRI deposit inflows more than double to $12.56 billion in April-September, led by FCNR(B) deposits: RBI...",
-   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOVlA0ZV9JaVF6Ni0wcGZnWE1qYkQ2OUJKQzN0RlJHSjdTTlEyVS13TklzQ0d6eWJvSXdiaFBXTC1Uak9RSjRzanE3TXZDQTRETi16cmRvR0t1Y2E5REh5RzB2b3NLVXUwNDRxSGFlTnI0bW9TZzVEUXlNUHVQcVRjb3B6eVFCanp3XzZ4SlZzbjhMeTF0RkJHQUNnVFhvSGgzVU9sNTlQM29uMVhFRzlNeEkyeVlyRnhGVmRFZlRFLURBSF9HMUx4M0xlMkZtaF9VWGdHTDFiZ2E5LWN5d1hPbG1MTmR3cVBiVTBPdHlCOWVFV1U2QnU4ek5yUkotc2N5TG5HZmFR0gGGAkFVX3lxTE5WUDRlX0lpUXo2LTBwZmdYTWpiRDY5QkpDM3RGUkdKN1NOUTJVLXdOSXNDR3p5Ym9Jd2JoUFdMLVRqT1FKNHNqcTdNdkNBNEROLXpyZG9HS3VjYTlESHlHMHZvc0tVdTA0NHFIYWVOcjRtb1NnNURReU1QdVBxVGNvcHp5UUJqendfNnhKVnNuOEx5MXRGQkdBQ2dUWG9IaDNVT2w1OVAzb24xWEVHOU14STJ5WXJGeEZWZEVmVEUtREFIX0cxTHgzTGUyRm1oX1VYZ0dMMWJnYTktY3l3WE9sbUxOZHdxUGJVME90eUI5ZUVXVTZCdTh6TnJSSi1zY3lMbkdmYVE?oc=5",
+   "title": "NRI deposit inflows more than double to $12.56 billion in April-September, led by FCNR(B) deposits: RBI Bulletin",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQdjdQaTVWYlg2Ym1oZzhqbFBTcTdoeFBtZ1hkMkF4MVQydDVuV0VUUmczd2VXMmNoQjRha1BrVlJYbllLUUVMVjRWTENYTEx0S2JvZ2ROajZzMjIxcFQxN09neldxVkVkaE45dVJNT25Ic05iNkIzeU5IcTBPR2ZlajJJWjIxaXJNbGdjYUhQV1NDZVI2NlRWdGNMRTFLamVBU2dxem80MjFGWG1aWF9zc0JOa2pHOG9kc3lFRWUyWi1QeV8zMkJDNG1ad04zM0YzejR4ZlpKX1ZtTlp3aDhkQ1IzT1NXdWdadTFfUkw0SEE5Z0hEWklTWUNRZUJjcFcx?oc=5",
    "date": "2026-11-25T14:35:20.000Z",
    "source": "Moneycontrol.com",
    "tags": [
@@ -372,19 +387,6 @@
    ],
    "via": "gnews",
    "id": "12de53cd4dba52fe"
-  },
-  {
-   "title": "SEBI simplifies KYC norms to ease investor onboarding, relaxes mobile number verification requirements",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOT0NEZXRpMzJ6RG8zSVlWdUNlSk13TVV6VlhxN3d1X3gzclNDbXBXbGZYSGRONG9PNkZKc3V3aFJUeUNGallEVk9OMTJQMXU1eXdscnJSNFVyQm00U0l4aUhod3lYenJsZHZQaFQ0OENaeTBoYlNaRTBVTVRDejd1eWdlcHZPTEhBS1FUNmp4blJBUEJ6YkNsX0lQSDB3Z2hzX0s0TlpHTHd4UEV2V0FSUEdKOGR3LWZpMUhJSVRad1U4eDJNWHFnSzFFdWJyOXdHZXFZTXZINzRSeGQ5VkRJNw?oc=5",
-   "date": "2026-11-25T13:42:00.000Z",
-   "source": "Big News Network.com",
-   "tags": [
-    "oci",
-    "kyc",
-    "regulator"
-   ],
-   "via": "gnews",
-   "id": "5e94880879da0b54"
   },
   {
    "title": "SEBI eases KYC norms, centralises supplementary client data to simplify onboarding",
@@ -727,6 +729,18 @@
    "id": "be181f1343e21da1"
   },
   {
+   "title": "Overseas Direct Investment by Indian Companies: FEMA ODI Rules, 400% Limit and APR",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMExjbUxDTnNHcmk4eUVDS3dIdEZXOG5iQzRleXNHMWRpQUZ4aG9UcklRaG9SRjQ1a040QjNkRmdFZjd2Rjl0dXZHQ3FSRWJrUjNOOU1YN2ZSR2Q4MXRqTlV2YU1jSkpLVVlsYlhVS2JjcmhtY2FnYmNacjZ2Z2hpcUNRalBEanlkaDVyVVQ0T2tYSjV1UUpCSllmcjlyZkRpdl91eWpHd2FKVFJP?oc=5",
+   "date": "2026-11-19T03:39:30.000Z",
+   "source": "TaxGuru",
+   "tags": [
+    "stocks",
+    "regulator"
+   ],
+   "via": "gnews",
+   "id": "24ee17b7649e2270"
+  },
+  {
    "title": "ESOPs for Non-Residents and Foreign Parent Shares: FEMA and Tax Rules",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOaHQ1WkxrMFNfNGg4U0RKa0tVMjZiUV9heG4yVEM1ZFh5Rm1nSFQ5WEdaVEQxcktmbzFGV3ZZeFZ3cEdhSGxtbEhyVUxha0dRT3g3bGFoWk1LQ3pBQkdyT3RRQzZUTVgtbWZnNTg0OHloT0Q3ME5nekRJWFR3VElrN09ONmtYMC1mQkExRQ?oc=5",
    "date": "2026-11-19T03:36:56.000Z",
@@ -863,7 +877,7 @@
   },
   {
    "title": "ICICI NRI 3-IN-1 Account: Buying a Stock on the Website",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcDVWc0lsZEtzOW9TZ2xyeHpNWjMxNm92anNfcHptRThxbnIweGRMR1FEN3ZYMElScUdUeThVUTVDMXRWTTlzeFlKc1JXRVItaGo1UF9ZRXlBMFBSa2pGaWdwQzR1bVVPaVlVeVJvMW1pTEkzVXBsa2VONUJlVmZvRzFuLU9TZ2lYeFZfdHB3RWROQVJLZ1N3aVNrdTBmeHdVOUhpcldUNFg2STVzT1FIVGVEQXc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSzhscjJoRjY2eVlPdmJuSGFBa050aW9QVm04dlg0ZnliSEc0TUhmTFloTDJkV1VyYnd4ZkpXZWFQbTd3b3NlU3RpZFF1RVoxakYzMnJyU2hubVcxTTBPM3JqTm5vcEZFQk5oMUtLaDJ4WXkyRFVnSEVDdXR6YnhUQWZQbnNJYkJuQWtqcGZRWXozNUtWdWppbC1QbHJ3ckNMQ29zZ3E4M0NjdGNUcXc?oc=5",
    "date": "2026-11-16T08:00:00.000Z",
    "source": "ICICI Direct",
    "tags": [
@@ -1039,8 +1053,8 @@
    "date": "2026-11-10T08:00:00.000Z",
    "source": "Moneycontrol.com",
    "tags": [
-    "uae",
-    "tax"
+    "tax",
+    "uae"
    ],
    "via": "gnews",
    "id": "3da502272fe70f4b"
@@ -1055,19 +1069,6 @@
    ],
    "via": "gnews",
    "id": "6baff9059d2cef34"
-  },
-  {
-   "title": "One Will or two? What NRIs with assets in India and Singapore need to know",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOVnhvSDZISUNSMVl4ODZneVVZVEduX2xfN2l4cnZBX2FiYVoyV3VKRHJxSmFNTWlLN0ljaTJTbEh3MjVHNjQ2QzZlYnB5SDJIR0hJNlpqdDVTVGloUWhHMUhBNTdXU2lFN0xWZ1MwTmE2TUVRcUdfX3lfOUhfbFh5ZEtscml6TS1OamZxb0RfMUgzVHBmdmtwNTRRSFJWbHBvVXJSbzRzTG5DQjNaQ19HY0VGc1RYRXY1aHpXUk1ldWZMMHk5XzludVpWNHBicXZ4dUZvQWpJVDBGcFJUM1E?oc=5",
-   "date": "2026-11-09T08:00:00.000Z",
-   "source": "Upstox",
-   "tags": [
-    "mf",
-    "tax",
-    "stocks"
-   ],
-   "via": "gnews",
-   "id": "fc49c83fce9ea1f4"
   },
   {
    "title": "NRIs can now complete online KYC from the US, UK, UAE and other FATF-compliant countries",
@@ -1086,16 +1087,17 @@
    "id": "ea8e9889b75b642f"
   },
   {
-   "title": "UAE NRIs weigh investment options as India plans stock tax changes",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxON0h3Y0hxNDJha2E4NWVaUDZReG04MWwtekRCZlpPYng0MDJNQTZzZ0J3cnhpTzhOWThTQmtNcmdxSHFWcVplR3lnYmZPTUxZVkxFWHhHRFRzdVFLVzR2Nm1GVlRXQjU5NUpPRFhERVQyV2FrdS1CU0l6dG5zd2NJbWlrNzlKUFhoRkFuVkRaU1FhVU53enVWTXVNRS0xVlNRbG5VSGNyWmhDSUk2UWlXcXg2bnJ4VjRvMzlz0gHOAUFVX3lxTFBOLTRMeXE2U21hRXo0eXJkZGNOQUtIRUV0YVQ5c2lLT05lUG9JdWlxWTNmaVc1R3JPcmpfTnItMERqcmRRN3JLUHFxVHJIMHNDWDZRV3NkYnltSWhfOXp4QjVfQ2dyZjJHdjRYV3Z3SjR0RlI1MXZSREMxU2s3aFFfVlF0NXdzbTV5Ni1PWUE5MlI1aDRRdGhWMXphaEViV3lXU1FwTFNrU0t5Vm5sLW42Qy1jREdINmZ2aW5wM3hmRzhhMmo1N1NvaGNfMzZR?oc=5",
-   "date": "2026-11-06T08:00:00.000Z",
-   "source": "Gulf News",
+   "title": "One Will or two? What NRIs with assets in India and Singapore need to know",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOVnhvSDZISUNSMVl4ODZneVVZVEduX2xfN2l4cnZBX2FiYVoyV3VKRHJxSmFNTWlLN0ljaTJTbEh3MjVHNjQ2QzZlYnB5SDJIR0hJNlpqdDVTVGloUWhHMUhBNTdXU2lFN0xWZ1MwTmE2TUVRcUdfX3lfOUhfbFh5ZEtscml6TS1OamZxb0RfMUgzVHBmdmtwNTRRSFJWbHBvVXJSbzRzTG5DQjNaQ19HY0VGc1RYRXY1aHpXUk1ldWZMMHk5XzludVpWNHBicXZ4dUZvQWpJVDBGcFJUM1E?oc=5",
+   "date": "2026-11-09T08:00:00.000Z",
+   "source": "Upstox",
    "tags": [
     "tax",
-    "uae"
+    "mf",
+    "stocks"
    ],
    "via": "gnews",
-   "id": "eb30d274caa063b9"
+   "id": "fc49c83fce9ea1f4"
   },
   {
    "title": "Parag Parikh Flexi Cap Fund: GIFT City sibling to invest in domestic scheme; check NFO dates, NRI, FII access and more",
@@ -1103,8 +1105,8 @@
    "date": "2026-11-06T08:00:00.000Z",
    "source": "Livemint",
    "tags": [
-    "mf",
     "gift",
+    "mf",
     "stocks"
    ],
    "via": "gnews",
@@ -1144,6 +1146,18 @@
    ],
    "via": "gnews",
    "id": "abffa288fa942686"
+  },
+  {
+   "title": "UAE NRIs weigh investment options as India plans stock tax changes",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxON0h3Y0hxNDJha2E4NWVaUDZReG04MWwtekRCZlpPYng0MDJNQTZzZ0J3cnhpTzhOWThTQmtNcmdxSHFWcVplR3lnYmZPTUxZVkxFWHhHRFRzdVFLVzR2Nm1GVlRXQjU5NUpPRFhERVQyV2FrdS1CU0l6dG5zd2NJbWlrNzlKUFhoRkFuVkRaU1FhVU53enVWTXVNRS0xVlNRbG5VSGNyWmhDSUk2UWlXcXg2bnJ4VjRvMzlz0gHOAUFVX3lxTFBOLTRMeXE2U21hRXo0eXJkZGNOQUtIRUV0YVQ5c2lLT05lUG9JdWlxWTNmaVc1R3JPcmpfTnItMERqcmRRN3JLUHFxVHJIMHNDWDZRV3NkYnltSWhfOXp4QjVfQ2dyZjJHdjRYV3Z3SjR0RlI1MXZSREMxU2s3aFFfVlF0NXdzbTV5Ni1PWUE5MlI1aDRRdGhWMXphaEViV3lXU1FwTFNrU0t5Vm5sLW42Qy1jREdINmZ2aW5wM3hmRzhhMmo1N1NvaGNfMzZR?oc=5",
+   "date": "2026-11-06T08:00:00.000Z",
+   "source": "Gulf News",
+   "tags": [
+    "uae",
+    "tax"
+   ],
+   "via": "gnews",
+   "id": "eb30d274caa063b9"
   },
   {
    "title": "Diwali 2026: How NRIs are celebrating Indian traditions across the world",
@@ -1425,17 +1439,6 @@
    "id": "e4a7d3ea0d302cd8"
   },
   {
-   "title": "Belong: How Ankur Choudhary Is Building a Digital Financial Platform for Global Indians",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdUpFZ1NDd3ZjRGZYZFRnTWl3Z1pDRG5qMGE1ZkE2NTZNXzF5SWRQeDJCdHBpYnY3X19QdkdtQjNwM0wyWkxGbXRmR0ZTQk5keWRScHdLN05ieE51UlZWMlQzdWpYcldOQUppdTZmMGZIY1dVUmdXUmx5TDZGQ3g2WkNXMld4MU8xTkgySTBQZ0szd0FnTXFaYWpUR2xRdExPTnRfbUVuTnJTY3k2b05nWDBQU2FhVUgxeTBkenVucE5wOEluS2R2dXFCNDZ6Zw?oc=5",
-   "date": "2026-11-04T08:00:00.000Z",
-   "source": "Indian Startup Times",
-   "tags": [
-    "gift"
-   ],
-   "via": "gnews",
-   "id": "07415696723cd036"
-  },
-  {
    "title": "Bombay HC’s message to Imran Khan is disquieting",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNb3JuZGVlT25BMWxMYnFUalpLbFQwNUhfaElKaFQzR0hMWVd4MUxFcFZUTE1CRjJLNWZzeG1QSHRIcmtlV1lrZGFfMGNPb2xMUlM1ZnhGRXdoM1dhVUVEWEJGQWE1bTR2cG1TbEtWMy1WbmNZdE84NWlkdl9Ia0JxVXF4TE1wLTJkcE15emJCbEFkaWVNaGN2Y2gzUWRld29ERzZSeHlhQTZ6QU1ObnBjM1FzeXIxd9IBvAFBVV95cUxOWGZVYmRqcDJ0bDFGR2h5VVZ0b1VnN192TnBITDU3Z2lLeWNoSkNuQjhjVm40allyTFVZbzRYNzdmTUx5eFcyNkx6MGVmMWhtNmxWV244ZTFWV2V2bEZfaU15eGxMbEpIajdKZHFpeGZYNTJzRVJPQTBFcHQ3SmdzMFdyT19EbENFQ3ZNaDRpa3ozOGpsaWFiVDJaTW1MVUZJWS1TbF8tbFY2Y29GZzJpdGNuQm5yVHhzZ2t0dQ?oc=5",
    "date": "2026-11-04T08:00:00.000Z",
@@ -1445,6 +1448,17 @@
    ],
    "via": "gnews",
    "id": "791a4c670f7fb94e"
+  },
+  {
+   "title": "Belong: How Ankur Choudhary Is Building a Digital Financial Platform for Global Indians",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdUpFZ1NDd3ZjRGZYZFRnTWl3Z1pDRG5qMGE1ZkE2NTZNXzF5SWRQeDJCdHBpYnY3X19QdkdtQjNwM0wyWkxGbXRmR0ZTQk5keWRScHdLN05ieE51UlZWMlQzdWpYcldOQUppdTZmMGZIY1dVUmdXUmx5TDZGQ3g2WkNXMld4MU8xTkgySTBQZ0szd0FnTXFaYWpUR2xRdExPTnRfbUVuTnJTY3k2b05nWDBQU2FhVUgxeTBkenVucE5wOEluS2R2dXFCNDZ6Zw?oc=5",
+   "date": "2026-11-04T08:00:00.000Z",
+   "source": "Indian Startup Times",
+   "tags": [
+    "gift"
+   ],
+   "via": "gnews",
+   "id": "07415696723cd036"
   },
   {
    "title": "Digi Yatra International Passenger Trial: ePassport Eligibility for NRIs, Airports and Flights",
@@ -1501,8 +1515,8 @@
    "date": "2026-11-02T08:00:00.000Z",
    "source": "Livemint",
    "tags": [
-    "tax",
-    "us"
+    "us",
+    "tax"
    ],
    "via": "gnews",
    "id": "2431349116fb94d0"
@@ -1549,7 +1563,8 @@
    "source": "NDTV",
    "tags": [
     "property",
-    "us"
+    "us",
+    "canada"
    ],
    "via": "gnews",
    "id": "9a10f0110a600e64"

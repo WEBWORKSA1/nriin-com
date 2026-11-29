@@ -1,5 +1,5 @@
 {
- "started": "2026-11-28T20:21:19.890Z",
+ "started": "2026-11-29T07:44:25.357Z",
  "feeds": [
   {
    "q": "NRI investment India",
@@ -19,7 +19,7 @@
   },
   {
    "q": "OCI cardholder investment India",
-   "n": 10
+   "n": 13
   },
   {
    "q": "GIFT City NRI",
@@ -47,7 +47,7 @@
   },
   {
    "q": "NRI stock market portfolio investment scheme",
-   "n": 11
+   "n": 15
   },
   {
    "q": "PFIC Indian mutual funds",
@@ -55,7 +55,7 @@
   },
   {
    "q": "NRI USA India investment",
-   "n": 10
+   "n": 5
   },
   {
    "q": "NRI Canada India investment",
@@ -71,11 +71,11 @@
   },
   {
    "q": "India DTAA tax treaty NRI",
-   "n": 10
+   "n": 9
   },
   {
    "q": "NRI remittance rupee",
-   "n": 10
+   "n": 7
   },
   {
    "rss": "SEBI",
@@ -118,10 +118,10 @@
   }
  ],
  "errors": [],
- "news": 138,
+ "news": 139,
  "videos": 62,
- "fx": 92.9761,
+ "fx": 92.9446,
  "watch": 11,
  "brief": "extractive",
- "finished": "2026-11-28T20:23:05.682Z"
+ "finished": "2026-11-29T07:46:06.613Z"
 }
