@@ -1,5 +1,5 @@
 {
- "started": "2026-11-29T20:43:24.027Z",
+ "started": "2026-11-30T08:44:44.755Z",
  "feeds": [
   {
    "q": "NRI investment India",
@@ -19,7 +19,7 @@
   },
   {
    "q": "OCI cardholder investment India",
-   "n": 10
+   "n": 12
   },
   {
    "q": "GIFT City NRI",
@@ -31,7 +31,7 @@
   },
   {
    "q": "NRI TDS capital gains",
-   "n": 9
+   "n": 10
   },
   {
    "q": "NRE NRO account rules",
@@ -47,7 +47,7 @@
   },
   {
    "q": "NRI stock market portfolio investment scheme",
-   "n": 10
+   "n": 9
   },
   {
    "q": "PFIC Indian mutual funds",
@@ -55,7 +55,7 @@
   },
   {
    "q": "NRI USA India investment",
-   "n": 4
+   "n": 9
   },
   {
    "q": "NRI Canada India investment",
@@ -75,7 +75,7 @@
   },
   {
    "q": "NRI remittance rupee",
-   "n": 8
+   "n": 9
   },
   {
    "rss": "SEBI",
@@ -118,10 +118,10 @@
   }
  ],
  "errors": [],
- "news": 142,
- "videos": 62,
- "fx": 92.9446,
+ "news": 148,
+ "videos": 61,
+ "fx": 93.1546,
  "watch": 11,
  "brief": "extractive",
- "finished": "2026-11-29T20:45:02.362Z"
+ "finished": "2026-11-30T08:46:34.733Z"
 }
