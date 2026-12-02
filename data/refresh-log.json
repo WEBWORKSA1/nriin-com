@@ -1,5 +1,5 @@
 {
- "started": "2026-12-01T02:41:17.804Z",
+ "started": "2026-12-02T11:00:13.153Z",
  "feeds": [
   {
    "q": "NRI investment India",
@@ -18,10 +18,6 @@
    "n": 10
   },
   {
-   "q": "OCI cardholder investment India",
-   "n": 10
-  },
-  {
    "q": "GIFT City NRI",
    "n": 15
   },
@@ -31,11 +27,11 @@
   },
   {
    "q": "NRI TDS capital gains",
-   "n": 15
+   "n": 9
   },
   {
    "q": "NRE NRO account rules",
-   "n": 15
+   "n": 10
   },
   {
    "q": "RBI NRI deposit",
@@ -47,7 +43,7 @@
   },
   {
    "q": "NRI stock market portfolio investment scheme",
-   "n": 11
+   "n": 15
   },
   {
    "q": "PFIC Indian mutual funds",
@@ -75,11 +71,11 @@
   },
   {
    "q": "NRI remittance rupee",
-   "n": 11
+   "n": 9
   },
   {
    "rss": "SEBI",
-   "n": 3,
+   "n": 2,
    "total": 30
   },
   {
@@ -91,28 +87,23 @@
    "rss": "RBI press releases",
    "n": 0,
    "total": 10
-  },
-  {
-   "yt": "NRI capital gains tax"
-  },
-  {
-   "yt": "OCI card and investing"
-  },
-  {
-   "yt": "Repatriation and Form 15CA/15CB"
   }
  ],
  "errors": [
+  "news \"OCI cardholder investment India\": HTTP 429",
   "yt \"NRI mutual fund KYC process\": fetch failed",
   "yt \"NRE vs NRO account explained\": fetch failed",
   "yt \"NRI demat account opening process\": fetch failed",
   "yt \"PFIC Indian mutual funds US NRI\": fetch failed",
-  "yt \"GIFT City investment for NRI\": fetch failed"
+  "yt \"NRI capital gains tax India\": fetch failed",
+  "yt \"GIFT City investment for NRI\": fetch failed",
+  "yt \"OCI card holder invest in India\": fetch failed",
+  "yt \"NRI repatriation 15CA 15CB\": fetch failed"
  ],
- "news": 160,
+ "news": 170,
  "videos": 60,
- "fx": 92.3848,
+ "fx": 92.5932,
  "watch": 11,
  "brief": "extractive",
- "finished": "2026-12-01T02:42:54.687Z"
+ "finished": "2026-12-02T11:02:09.174Z"
 }

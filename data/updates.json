@@ -1,11 +1,23 @@
 {
- "updated": "2026-12-01T02:42:13.921Z",
- "count": 160,
+ "updated": "2026-12-02T11:01:29.077Z",
+ "count": 170,
  "items": [
+  {
+   "title": "SEBI Order for Compliance - General Remittance Order dated 01.12.2026 in Recovery Certificate No. 1521 of 2018 issued against Dipak Kumar Shah in the matter of Eltrol Ltd.",
+   "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-general-remittance-order-dated-01-12-2026-in-recovery-certificate-no-1521-of-2018-issued-against-dipak-kumar-shah-in-the-matter-of-eltrol-ltd-_106009.html",
+   "date": "2026-12-02T11:01:27.026Z",
+   "source": "SEBI",
+   "tags": [
+    "regulator",
+    "banking"
+   ],
+   "via": "rss",
+   "id": "aaa1c820d12f1a28"
+  },
   {
    "title": "SEBI Order for Compliance – General Remittance Order dated 27.11.2026 in Recovery Certificate No. 2862 of 2020 issued against Rohini Popatlal Parikh in the matter of Kushal Tradelink Ltd.",
    "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/sebi-order-for-compliance-general-remittance-order-dated-27-11-2026-in-recovery-certificate-no-2862-of-2020-issued-against-rohini-popatlal-parikh-in-the-matter-of-kushal-tradelink-ltd-_105970.html",
-   "date": "2026-12-01T02:42:11.991Z",
+   "date": "2026-12-02T11:01:27.026Z",
    "source": "SEBI",
    "tags": [
     "regulator",
@@ -13,6 +25,59 @@
    ],
    "via": "rss",
    "id": "ae0f67908502d795"
+  },
+  {
+   "title": "Non-residents under govt-notified schemes must file Form 173B for foreign income tax exemption: New CBDT rule",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOdFZBZ19MbEIzT0dqMzZWYVhNdTN1a1BVRG80c25Oa2gxZWNWc1ZOZGV1S2pFdjJXOXhsSGVCQkNyN2JwX05GdWt1LWQtRmRkZU9yY1FUdExyQnFSZE55QnFLLVlMcHdialAzRmJzQWpEY09SU0Q3VjE4Q1g2ZXNyUS11RG5oV0JHcEgzOTBFVEgySzZ3SHA0Y0FPbW1rWVRlcXdaUEluZ2Q5bUxHUlpPdVJkLW9FU2Y5dkR2LUtEZGZRemJxcDJVTjFWM2RzQWd3dE9iQTN3U3hfWVJDTS1oSGNCbjlxSUVRVURCY2Zoai1hTXBDMHQ3V3RfX25pUFRqOHVudHZ30gGLAkFVX3lxTE5OQnBlUzQxMmhxSjkxVF9lRlBiQjQ0ZzNGY1pRaDk1clhYRU5sVHRRRXZvWVRaalNENGgycHpIMEN1TmJjUy1wcmZLUEtZZHZEWXM1dWRaQ29YMzI1RlpWYWZ1alhCaE9YTFo3VXRwcGw5cTBqSlRqMTZUZHI3cGZ3SG9YcnVGVk54UkZtRGNqVzc1M1RicGZZaDlIZ3NOLVRuUGxtWVdQbXhuM01pMVlOZl83ZUwzb3hMQU1iR3VpeXRyZVdsT3VER3hlR2dFd0RKbFRhcjliYlUxRnpCU01CcUhneXhHR1FJRlpaWlh6TW9BYzhLNFdqZkMwY0pVRGUyTWp6bWlnSW9iZw?oc=5",
+   "date": "2026-12-02T05:42:10.000Z",
+   "source": "Livemint",
+   "tags": [
+    "tax",
+    "regulator"
+   ],
+   "via": "gnews",
+   "id": "735d65b89fdbe462"
+  },
+  {
+   "title": "SEBI Allows NRIs and OCI Cardholders to Complete Investment KYC Online from Abroad Starting December 3, 2026 - Chugh, LLP",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNU3BOY1FxMlNOTG5fZG4welE5WTgyOFZ4dllrb3N3VXNlSjZDOGRmV2x2Tnd0UEE5aDJEdlg1OTEyell3OHhsbnd3YlNOUmJoM2JBVDJQQlg5MEhyRmRPbkFqci1YQVZpMHBqNUdKRDk5X2hkRnZ5Tmc2a011TTBRTGd0U1dxZXE5OHBHWDMxUHpra2NRSC0wT3FmWFYxQVFCeHA0Tk5QcjlNQzVhRU5wa0plTFlueXdKXy1qZTZxSzAtbFQ4THJyV0NYUkQ5MFU?oc=5",
+   "date": "2026-12-02T00:11:23.000Z",
+   "source": "Chugh, LLP - Attorneys & CPAs",
+   "tags": [
+    "kyc",
+    "oci",
+    "regulator",
+    "canada",
+    "uk",
+    "banking"
+   ],
+   "via": "gnews",
+   "id": "28df7186132bf52f"
+  },
+  {
+   "title": "ICICI Life Global Wealth Plan Opens Dollar Investing In GIFT City - Newz Daddy",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdUc0VXVsdzJVenJPeUY4WDZYbXZhRDg4bG5BSHo2UC1yekdHWUdZclJick81NVNMSXBLUTNyekJCY3U0c2s1MDJwZG1iWEtsYndzazN4bXRhSGU4ZDhCM2QzUzlwc3JSeXFmbmVQNk9CbkRCRVRyTV80eWFWQ3V6NFY0TFpya3F0QTUxcF9PcGh6T253b2dLYjZiTjVaNlnSAZ8BQVVfeXFMTnVHNFV1bHcyVXpyT3lGOFg2WG12YUQ4OGxuQUh6NlAtcnpHR1lHWXJSYnJPNTVTTElwS1EzcnpCQmN1NHNrNTAycGRtYlhLbGJ3c2szeG10YUhlOGQ4QjNkM1M5cHNyUnlxZm5lUDZPQm5EQkVUck1fNHlhVkN1ejRWNExacmtxdEE1MXBfT3Boek9ud29nS2I2Yk41WjZZ?oc=5",
+   "date": "2026-12-01T13:32:58.000Z",
+   "source": "Newz Daddy",
+   "tags": [
+    "gift"
+   ],
+   "via": "gnews",
+   "id": "da9ea79fa578012c"
+  },
+  {
+   "title": "NRI Financial Checklist for 2027: What to Review Before the New Year Begins",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVTNHM0pkXzNnZkhHSW00RjlZMUZTQV80VFp5NzYySFFjZmVoWkNvUVJkNUd3dFo5bEtTZDhLdzFCVEhtZmNYYTRORklFX2VRX3FUb0h2b1pMTk5KLWRXVDNUOU11T3YzV3Zuck0yQ1JNM0tMVkstSXdLaUFNR0ZYVkdoblN2Z0s0OUlBTlpEMnFfc0J3Wk1YNFQ2REVYdE0yQ1E2N0o4QzExRVpsTG1HNU9sRDExUdIBtgFBVV95cUxQVTNHM0pkXzNnZkhHSW00RjlZMUZTQV80VFp5NzYySFFjZmVoWkNvUVJkNUd3dFo5bEtTZDhLdzFCVEhtZmNYYTRORklFX2VRX3FUb0h2b1pMTk5KLWRXVDNUOU11T3YzV3Zuck0yQ1JNM0tMVkstSXdLaUFNR0ZYVkdoblN2Z0s0OUlBTlpEMnFfc0J3Wk1YNFQ2REVYdE0yQ1E2N0o4QzExRVpsTG1HNU9sRDExUQ?oc=5",
+   "date": "2026-12-01T09:50:51.000Z",
+   "source": "ThePrint",
+   "tags": [
+    "tax",
+    "banking",
+    "us",
+    "canada"
+   ],
+   "via": "gnews",
+   "id": "858e4f5ebc791d27"
   },
   {
    "title": "SEBI Order for Compliance - General Remittance Order dated 26.11.2026 in Recovery Certificate No. 520 of 2014 issued against Suresh Hanswal in the matter of synchronized Trading by connected persons",
@@ -55,9 +120,9 @@
    "date": "2026-11-30T13:01:35.000Z",
    "source": "TaxCorp AI",
    "tags": [
-    "banking",
     "tax",
     "regulator",
+    "banking",
     "stocks"
    ],
    "via": "gnews",
@@ -142,7 +207,7 @@
   },
   {
    "title": "Kerala High Court upholds US court’s recovery order, directs NRI to repay Rs 1.05 crore",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNckkzczJJeDBSN3VvZHlzYWp3aVcwVi1EajRSSUtoV0l0UUtLMVJWZ1RyejlITnUyWEduUGFENXRjQzk2d05NemJaQlB4b09ZNE5OVWdkWF9rTEJvTUhGNGk4dTN2aEw1bGZsVUxEZE1KODhDSmRVVmhreHhXNTlZaW1WR1MzRWJpRTZLVGw0OFhrLUFMS1dXQVdkdGhmbm1iQ0VXYVJUSURNN3FDeFBEODg4N2pEQS1CZzRIZNIBvAFBVV95cUxNckkzczJJeDBSN3VvZHlzYWp3aVcwVi1EajRSSUtoV0l0UUtLMVJWZ1RyejlITnUyWEduUGFENXRjQzk2d05NemJaQlB4b09ZNE5OVWdkWF9rTEJvTUhGNGk4dTN2aEw1bGZsVUxEZE1KODhDSmRVVmhreHhXNTlZaW1WR1MzRWJpRTZLVGw0OFhrLUFMS1dXQVdkdGhmbm1iQ0VXYVJUSURNN3FDeFBEODg4N2pEQS1CZzRIZA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLWNJQUVUOTFUMEVOcEpDeVNBNnJNemI5NXJidnhXMFRkQkczeDNWbzNiWURUYldZOG5VVlhEd3Vud3gzYUROc0h1MkJUTDhCRzl1cDJodnN4c2gzTEtwMktGdmdXQnBDdlctWU8xd2J2ZDVBTVBXYUlZT0Q3dEpxcjBrV0F1UUlNWlJWVW9MdkQzTHZqcmRjVHVKNU12MVdJdGcwVnMtd05LNm1UU21KbWhGTmdLd9IBvAFBVV95cUxNckkzczJJeDBSN3VvZHlzYWp3aVcwVi1EajRSSUtoV0l0UUtLMVJWZ1RyejlITnUyWEduUGFENXRjQzk2d05NemJaQlB4b09ZNE5OVWdkWF9rTEJvTUhGNGk4dTN2aEw1bGZsVUxEZE1KODhDSmRVVmhreHhXNTlZaW1WR1MzRWJpRTZLVGw0OFhrLUFMS1dXQVdkdGhmbm1iQ0VXYVJUSURNN3FDeFBEODg4N2pEQS1CZzRIZA?oc=5",
    "date": "2026-11-30T06:46:14.000Z",
    "source": "The Indian Express",
    "tags": [
@@ -221,10 +286,10 @@
    "date": "2026-11-29T22:25:56.000Z",
    "source": "TaxGuru",
    "tags": [
-    "mf",
     "tax",
     "property",
     "regulator",
+    "mf",
     "banking"
    ],
    "via": "gnews",
@@ -272,10 +337,10 @@
    "date": "2026-11-28T03:21:00.000Z",
    "source": "CAclubindia",
    "tags": [
-    "regulator",
-    "oci",
     "tax",
+    "regulator",
     "stocks",
+    "oci",
     "banking"
    ],
    "via": "gnews",
@@ -287,10 +352,10 @@
    "date": "2026-11-27T22:23:16.000Z",
    "source": "AsiaTechDaily",
    "tags": [
+    "mf",
     "gift",
     "us",
-    "canada",
-    "mf"
+    "canada"
    ],
    "via": "gnews",
    "id": "3862b18474c68fa9"
@@ -332,7 +397,7 @@
   },
   {
    "title": "The weak rupee is quietly repricing the NRI’s Indian wealth",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZ0lleFNLd3k2d2xoWnM5VDBrdUx5NDF2aEVkUFBWVFdMd0stdVQ0b29IMVZwR3NGaEJSekdzeTl5SWhrU05vTjJ1MnZxUVhFcHp5M1o2S3ZXWkZkQ0Zfc205ZWFuOG9nMWVia0Fyclp1amtaWFFUclNOZUVlakRjRWhsNXNYbUtvLThybzlqOGFCWW9KckJqLWQtNXE3NXVCTjJZcnM4eThCTUhrQWlXc2JUa25oeFJoeHA4RGNfMWtsVGo3dGpfUEhGNnY2aHBYOUxQR9IB1AFBVV95cUxQZ0lleFNLd3k2d2xoWnM5VDBrdUx5NDF2aEVkUFBWVFdMd0stdVQ0b29IMVZwR3NGaEJSekdzeTl5SWhrU05vTjJ1MnZxUVhFcHp5M1o2S3ZXWkZkQ0Zfc205ZWFuOG9nMWVia0Fyclp1amtaWFFUclNOZUVlakRjRWhsNXNYbUtvLThybzlqOGFCWW9KckJqLWQtNXE3NXVCTjJZcnM4eThCTUhrQWlXc2JUa25oeFJoeHA4RGNfMWtsVGo3dGpfUEhGNnY2aHBYOUxQRw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRXBkak1tOUFFaHplLVlIZFMtV3VSUlh1ZTBLOGFpd2lrMG9QYmJUdUZEX0dYaTNodi1OZ1dydEdZU0RLY21QeUs5eFJsRTV2Z0ZCcFhuQTNUUV94MmhXYVBhSE92MUNvcm9qekg4N2dCVkRBaUo5QmU0Zm5PdVFUTWNrWnl1YW5YVGlfNnU3ekEwQ3ZoQXZ1ZFFNYnNxVUFaOTZ4ajB0bl9tYWtfeXhkVWUzVl9BUFZfRndFdWs1RGQ3LVUyVUhmYTBxaVVQN0HSAdQBQVVfeXFMUGdJZXhTS3d5NndsaFpzOVQwa3VMeTQxdmhFZFBQVlRXTHdLLXVUNG9vSDFWcEdzRmhCUnpHc3k5eUloa1NOb04ydTJ2cVFYRXB6eTNaNkt2V1pGZENGX3NtOWVhbjhvZzFlYmtBcnJadWprWlhRVHJTTmVFZWpEY0VobDVzWG1Lby04cm85ajhhQllvSnJCai1kLTVxNzV1Qk4yWXJzOHk4Qk1Ia0FpV3NiVGtuaHhSaHhwOERjXzFrbFRqN3RqX1BIRjZ2NmhwWDlMUEc?oc=5",
    "date": "2026-11-27T08:25:04.000Z",
    "source": "CNBC TV18",
    "tags": [
@@ -381,9 +446,9 @@
    "date": "2026-11-27T03:25:00.000Z",
    "source": "CAclubindia",
    "tags": [
-    "stocks",
     "oci",
-    "regulator"
+    "regulator",
+    "stocks"
    ],
    "via": "gnews",
    "id": "5f07274c75ab1a9f"
@@ -518,6 +583,17 @@
    "id": "f1bf20c8f4fb267e"
   },
   {
+   "title": "Telugu NRI among 13 dead in UAE bus accident",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBicjMzUGRwVnd0MG5BVGN6VjF5VXVJazVYVVZ1OUtrWHJYV0d1Z1Vmck02eXJ5LXhqOFV4MVM0eklQNU4tS1cxV1BYTWlFZlhNUHJmVXpTZGNUUVM4OS1vOHd2YTBEVVpLay1sQ09CR3lDWEh1R1EtZzdSZw?oc=5",
+   "date": "2026-11-25T16:59:25.000Z",
+   "source": "Telangana Today",
+   "tags": [
+    "uae"
+   ],
+   "via": "gnews",
+   "id": "35983b2382d5f84c"
+  },
+  {
    "title": "NRI deposit inflows reach $125.6 billion in April-September period",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPM0RVR3F4WGVQZ2RCbWR1dGd2ZHZLczZ0SXVzQjB4VG5VWEwtcmUzY2xycF9KTlZ5Mnd4aE9PSnRWN2pDZ0UzYXZFd1l3S2FKclJKSFhXR19VcUNTN2NVdUNiR1hfTldiNl9ZMGpzUldmYnFENWhvUExRUjVoN3AtQmVSQzhuRzI4X0JGVExXZlU3bkx0VVE?oc=5",
    "date": "2026-11-25T16:19:02.000Z",
@@ -553,8 +629,8 @@
    "id": "f49cea483f0e206c"
   },
   {
-   "title": "NRI deposit inflows more than double to $12.56 billion in April-September, led by FCNR(B) deposits: RBI Bulletin",
-   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQdjdQaTVWYlg2Ym1oZzhqbFBTcTdoeFBtZ1hkMkF4MVQydDVuV0VUUmczd2VXMmNoQjRha1BrVlJYbllLUUVMVjRWTENYTEx0S2JvZ2ROajZzMjIxcFQxN09neldxVkVkaE45dVJNT25Ic05iNkIzeU5IcTBPR2ZlajJJWjIxaXJNbGdjYUhQV1NDZVI2NlRWdGNMRTFLamVBU2dxem80MjFGWG1aWF9zc0JOa2pHOG9kc3lFRWUyWi1QeV8zMkJDNG1ad04zM0YzejR4ZlpKX1ZtTlp3aDhkQ1IzT1NXdWdadTFfUkw0SEE5Z0hEWklTWUNRZUJjcFcx?oc=5",
+   "title": "NRI deposit inflows more than double to $12.56 billion in April-September, led by FCNR(B) deposits: RBI...",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQdjdQaTVWYlg2Ym1oZzhqbFBTcTdoeFBtZ1hkMkF4MVQydDVuV0VUUmczd2VXMmNoQjRha1BrVlJYbllLUUVMVjRWTENYTEx0S2JvZ2ROajZzMjIxcFQxN09neldxVkVkaE45dVJNT25Ic05iNkIzeU5IcTBPR2ZlajJJWjIxaXJNbGdjYUhQV1NDZVI2NlRWdGNMRTFLamVBU2dxem80MjFGWG1aWF9zc0JOa2pHOG9kc3lFRWUyWi1QeV8zMkJDNG1ad04zM0YzejR4ZlpKX1ZtTlp3aDhkQ1IzT1NXdWdadTFfUkw0SEE5Z0hEWklTWUNRZUJjcFcx0gGGAkFVX3lxTE5WUDRlX0lpUXo2LTBwZmdYTWpiRDY5QkpDM3RGUkdKN1NOUTJVLXdOSXNDR3p5Ym9Jd2JoUFdMLVRqT1FKNHNqcTdNdkNBNEROLXpyZG9HS3VjYTlESHlHMHZvc0tVdTA0NHFIYWVOcjRtb1NnNURReU1QdVBxVGNvcHp5UUJqendfNnhKVnNuOEx5MXRGQkdBQ2dUWG9IaDNVT2w1OVAzb24xWEVHOU14STJ5WXJGeEZWZEVmVEUtREFIX0cxTHgzTGUyRm1oX1VYZ0dMMWJnYTktY3l3WE9sbUxOZHdxUGJVME90eUI5ZUVXVTZCdTh6TnJSSi1zY3lMbkdmYVE?oc=5",
    "date": "2026-11-25T14:35:20.000Z",
    "source": "Moneycontrol.com",
    "tags": [
@@ -633,16 +709,16 @@
   },
   {
    "title": "What NRIs in the Gulf, US and Canada should check before investing in India through PMS",
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNZUtkRUZETVRoZWdMRTZqem50VGtxSjV5ZmZObVN3bDNEaFJFTGZneTJCSkNOOTdyMUNqYk5pa3RUaXpVVnEwTm9lR2hBZXZ3TFdkaXRwNHRTVGxoMzZCY2VVdzhkLTF1ZHFIUzNxVEhadllwcl9NS09JME5JOHpXZkJqa0RnRDZFdmZmbG1obWI3MjdEOU9JTnp6X095d2F3R002VzN0OGQ4cDQxUDBTamlPVE1oMzllZ0V0RUxTSDJhU25VWlZVWndHR3ExZWp4TU9xODM5aFVJR2hHZnpQZmVDVlRwWER2Qjk0MkhCUW11Zw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNZUtkRUZETVRoZWdMRTZqem50VGtxSjV5ZmZObVN3bDNEaFJFTGZneTJCSkNOOTdyMUNqYk5pa3RUaXpVVnEwTm9lR2hBZXZ3TFdkaXRwNHRTVGxoMzZCY2VVdzhkLTF1ZHFIUzNxVEhadllwcl9NS09JME5JOHpXZkJqa0RnRDZFdmZmbG1obWI3MjdEOU9JTnp6X095d2F3R002VzN0OGQ4cDQxUDBTamlPVE1oMzllZ0V0RUxTSDJhU25VWlZVWndHR3ExZWp4TU9xODM5aFVJR2hHZnpQZmVDVlRwWER2Qjk0MkhCUW11Z9IB9wFBVV95cUxOVVJVU2F5eTBLb2lLSzdlcWRfYU5OY0hCX3RneDVEb0RVbHdLcXNGYzU3Y2lGYWhWY2xUTm05V0YtR3ZXU3JMaWNNVjNUb2pZUzVGb3pPOEplM1VJR2NNcl9sNkdSbjlIYmlMZGhFdVlzSVRUdHQyRW5jU3YyZW1NVENUdzU2bHdTcHl5d1dMbWQ2OXBiY0ZLUEtFUGJBejZ6Z2RMOExyZmZHMkw2LWNHY3dndTFLYTVMWkdSbjJ0X3dkSi00bzkyWnZmOWxHVEtoRC10aWpneXpDbnJBMWtmZnNmaVZ0dFQyQThZWFJCeEJrQXVfSUtj?oc=5",
    "date": "2026-11-25T09:21:18.000Z",
    "source": "Moneycontrol.com",
    "tags": [
-    "gift",
+    "mf",
     "us",
     "canada",
+    "gift",
     "tax",
-    "uae",
-    "mf"
+    "uae"
    ],
    "via": "gnews",
    "id": "f53fc3ec3efa7c9c"
@@ -760,8 +836,8 @@
    "date": "2026-11-23T08:00:00.000Z",
    "source": "Univest",
    "tags": [
-    "gift",
-    "stocks"
+    "stocks",
+    "gift"
    ],
    "via": "gnews",
    "id": "be99d1c73d786cf3"
@@ -846,30 +922,14 @@
    "date": "2026-11-21T08:00:00.000Z",
    "source": "The Economic Times",
    "tags": [
-    "tax",
+    "stocks",
     "mf",
     "banking",
-    "stocks",
+    "tax",
     "gift"
    ],
    "via": "gnews",
    "id": "88282e1b02ccee70"
-  },
-  {
-   "title": "SEBI Allows NRIs and OCI Cardholders to Complete Investment KYC Online from Abroad Starting December 3, 2026 - Chugh, LLP",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNU3BOY1FxMlNOTG5fZG4welE5WTgyOFZ4dllrb3N3VXNlSjZDOGRmV2x2Tnd0UEE5aDJEdlg1OTEyell3OHhsbnd3YlNOUmJoM2JBVDJQQlg5MEhyRmRPbkFqci1YQVZpMHBqNUdKRDk5X2hkRnZ5Tmc2a011TTBRTGd0U1dxZXE5OHBHWDMxUHpra2NRSC0wT3FmWFYxQVFCeHA0Tk5QcjlNQzVhRU5wa0plTFlueXdKXy1qZTZxSzAtbFQ4THJyV0NYUkQ5MFU?oc=5",
-   "date": "2026-11-20T11:51:51.000Z",
-   "source": "Chugh, LLP - Attorneys & CPAs",
-   "tags": [
-    "kyc",
-    "oci",
-    "regulator",
-    "canada",
-    "uk",
-    "banking"
-   ],
-   "via": "gnews",
-   "id": "28df7186132bf52f"
   },
   {
    "title": "Chugh, LLP - Attorneys & CPAs - Chugh, LLP",
@@ -901,7 +961,7 @@
    "title": "Bank of Maharashtra to Raise $175M via Overseas Bonds",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb3pYWjFzNEc0V2JTdnlHVi13VW93c2pMSjJfLXRya0pRc2w3UmN0WEhHU2FCUTllNC05X2lRVEFFMVpfRHl5aWtYMzY2dmNBOXFnZ056UHhzX0RHbWJpSFBVaE9yZ2pWY2gxWDBNdXBMLVF0aHdtQmprLUxlbW8yVnQ1c3RvV2Qza3JZN0RpeFo4U2RIcGtGNFozYnRqc1gwVlA0a2VPMNIBrAFBVV95cUxOeGNJRW4ydXhQNFpfQVJsVWY2Z0tXSmc2VXR0cDFjdU5OU0xMWVk1N3NsYVJNNDRLX25hckFMQ0NDMWdJSGVQdVh5NXR0U2dfSl9sOGNLQXM5b05meHE5OUprUkFnWnlXaWF0RENocmp6MmlhSUVBanY2NVMwX1EyNG9ENS0zWEVfSDg1UXZDbnhDRGtFczBaSW04TVJwbnhqNFdpS0E2RVhtdVZW?oc=5",
    "date": "2026-11-20T08:00:00.000Z",
-   "source": "Rediff MoneyWiz",
+   "source": "Rediff Money",
    "tags": [
     "gift"
    ],
@@ -1008,13 +1068,13 @@
   {
    "title": "Centricity WealthTech launches NRI wealth biz, targets Rs 400 cr revenue",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTXBsdHlsVnNKRl9HVU9NamJFTXQwMFA3UHFfdl9OLXlPLVdFa19UT1g4cDBEcHBZRm9jdnB6TzVLQnhzZkxnazdVQ19KV0ZUMkpRcjFCdHc0bGVjejl0aHRYc3dDZ3V4RFNMc2d1WmhZY2s0NzhiRnlfdHRPQnNDVndfT295OTdLV2V4ZEhyOGlBNHhoNlZndmZycFNmZ2kxR2lKSTluY2NLXzhrWHdaR1l4WQ?oc=5",
-   "date": "2026-11-18T17:40:11.000Z",
+   "date": "2026-11-18T08:00:00.000Z",
    "source": "Cafemutual",
    "tags": [
+    "mf",
     "gift",
     "canada",
-    "uk",
-    "mf"
+    "uk"
    ],
    "via": "gnews",
    "id": "72b70290796f9fab"
@@ -1091,18 +1151,6 @@
    "id": "9f7e2e2971201c7f"
   },
   {
-   "title": "NPS KYC norms for NRI seafarers revised: Employment contract, continuous discharge certificate to be treat",
-   "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOOFJNeFdDTzM5M29MdmJFV19JaHlfeVZ1MGc5d0R6cndicmxzaTJjb2dlbjJleC1rLW1saHNJVmhhOWMwQm02RGx1aTY3bG1kTF9reS1Sd0taTWdiRWxOWGlXRzJMOWt0YmlhQ1pOSlh6ejlhMnE0QnFQSF92SW5jbjJpSXpMNGJmcklHOVNod1hhNEoyb0lYdW1EVzdrSWJKWVZKZkxsRDFtbDJ1LVhYa0ZwMk1ZaU01U2lRdlV6blRfUDdFT3JGemFaY05GOWNENnd0aXNxSjhWcHZaUG1NOVlGckdPOUFOV0tOa2FmMG5GRHBBdkZCSmFvTlI1akZZUFdhbHhlcHh3X0NTOG9lRk1aamNLanlqLXZRckFVOTZFa29iMlFpRTB30gGvAkFVX3lxTE56M0JGR1ZETi1TVUpId3NkVU00XzhOSUhDcWRtQlZXeHlHaC1NaHBNN0xtRHg0bTNDN2VzMGZWYjRWcWljT3lzV2d0cmVMamZLbUtvbzdUUXlmWU02cHpqLWZWdDVQaHNTdjE3NkxpNE44RThiSTVtLXNuZUh1SE1oeElSTEhpQUVGN2l2NEVfbTdNd1p3NTE5RzdzNnR5aVpMdkFPbGpqaW5zOEJPQmpxeDZfQ1ZNNlprV3JTRm9VWXZiUTNxV203S1pmR3BOZ3hoVS1tdXFhREMxZ0F5ZnE5dER4TXVzV3JkMFBDaEp5bGlMcm1aWW5lMlVURFhBREFDN0sxVHphRmpreDhXaS16TlpiVG1KVVJ6cktTMFQ5emlVNzQ3U1h0TVh4T0o4VQ?oc=5",
-   "date": "2026-11-17T08:00:00.000Z",
-   "source": "The Economic Times",
-   "tags": [
-    "kyc",
-    "mf"
-   ],
-   "via": "gnews",
-   "id": "a0dbbb783dd51d7d"
-  },
-  {
    "title": "India's Centricity onboards 40 private bankers for new NRI business",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNa1NZempNUnQ4TUV0NE9sNi1WbmtKXzJoQ0hmWVB1VEFkdHRCSG84N0pZTFNMaEhJWXFmR3FmNm4ySXg0cGVzcXRhSFA4bGFzd0cyM3dkelo2QWx6ZkJKSXpRYi1RVUNlRzgzdU5pczNBYTlfVUlld3J2ZmpLMWFrYXJjeFFoVkZMV2ppVndnM2R2RC04QjF4UXpfX2xmT0Z4TjI4RURSTDJnQQ?oc=5",
    "date": "2026-11-17T08:00:00.000Z",
@@ -1116,6 +1164,30 @@
    ],
    "via": "gnews",
    "id": "638e25d4809767dc"
+  },
+  {
+   "title": "NPS KYC norms for NRI seafarers revised: Employment contract, continuous discharge certificate to be treat",
+   "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOOFJNeFdDTzM5M29MdmJFV19JaHlfeVZ1MGc5d0R6cndicmxzaTJjb2dlbjJleC1rLW1saHNJVmhhOWMwQm02RGx1aTY3bG1kTF9reS1Sd0taTWdiRWxOWGlXRzJMOWt0YmlhQ1pOSlh6ejlhMnE0QnFQSF92SW5jbjJpSXpMNGJmcklHOVNod1hhNEoyb0lYdW1EVzdrSWJKWVZKZkxsRDFtbDJ1LVhYa0ZwMk1ZaU01U2lRdlV6blRfUDdFT3JGemFaY05GOWNENnd0aXNxSjhWcHZaUG1NOVlGckdPOUFOV0tOa2FmMG5GRHBBdkZCSmFvTlI1akZZUFdhbHhlcHh3X0NTOG9lRk1aamNLanlqLXZRckFVOTZFa29iMlFpRTB30gGvAkFVX3lxTE56M0JGR1ZETi1TVUpId3NkVU00XzhOSUhDcWRtQlZXeHlHaC1NaHBNN0xtRHg0bTNDN2VzMGZWYjRWcWljT3lzV2d0cmVMamZLbUtvbzdUUXlmWU02cHpqLWZWdDVQaHNTdjE3NkxpNE44RThiSTVtLXNuZUh1SE1oeElSTEhpQUVGN2l2NEVfbTdNd1p3NTE5RzdzNnR5aVpMdkFPbGpqaW5zOEJPQmpxeDZfQ1ZNNlprV3JTRm9VWXZiUTNxV203S1pmR3BOZ3hoVS1tdXFhREMxZ0F5ZnE5dER4TXVzV3JkMFBDaEp5bGlMcm1aWW5lMlVURFhBREFDN0sxVHphRmpreDhXaS16TlpiVG1KVVJ6cktTMFQ5emlVNzQ3U1h0TVh4T0o4VQ?oc=5",
+   "date": "2026-11-17T08:00:00.000Z",
+   "source": "The Economic Times",
+   "tags": [
+    "kyc",
+    "mf"
+   ],
+   "via": "gnews",
+   "id": "a0dbbb783dd51d7d"
+  },
+  {
+   "title": "Returning to India? What happens to your NRE fixed deposit",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONG8xT1dHcm91ZnBPNnJqMS1XN29KVzNHWldnMGFpOGNqX3kzcFFuSXdTTzAtaGlmU1RBdk5Idkg4YUxwMGNKMzlfenpsN2E5Wkp2LW1XZ0t1ZEs4TmdrTEpUZzlYa1R5RXQyVHBfYzViS2VWSmo1WFVQeW9CZzJ5ZHpHRFMxVWxjZmRRbHZQMERVck03OGZFV3A1RXBwR2xrSkRxS19mSXBhY1NhRnRSSm0zZF9hOE4temN2UkJOWDM1clXSAcgBQVVfeXFMT2RnTlFLTjZxMi1fQVRhVlFpYWd6bnF4VHVuWDFWWE1sVGVRZWY2V2dEV2RFWkpzTGNVUDhha2xTcmhCODdMd3pxOUl4YVFQclJhMG1HX0RLV2FzMEpzTlVqUFZJT1lPTnIyWlZrX1BqN1hDMFpJTkcxR1NLVEFTS2RQTVB4M1QtSUhLU2JTQS16emNaSnhQaWdzNWdlbzRfSnNQU04tWER1Ykg0UUp4eWFKTWlzdHAtVUVsZjNKS2RKZUNSRTJ1eUg?oc=5",
+   "date": "2026-11-17T08:00:00.000Z",
+   "source": "Livemint",
+   "tags": [
+    "tax",
+    "banking"
+   ],
+   "via": "gnews",
+   "id": "7d594631ef8a497f"
   },
   {
    "title": "NPS KYC rules eased for NRI seafarers: Check new address proof norms",
@@ -1157,11 +1229,23 @@
    "date": "2026-11-15T08:00:00.000Z",
    "source": "IndianEagle",
    "tags": [
-    "oci",
-    "kyc"
+    "us",
+    "kyc",
+    "canada",
+    "uk",
+    "oci"
    ],
    "via": "gnews",
    "id": "d5a69dc2c21d7db4"
+  },
+  {
+   "title": "Global investment, NRI affairs dept to rope in external agency",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOYjVmZVdJN3k2Z1VxVHIzeWhzYzNCVkFIU2hDMFlOdzJ3cjB5THoyRHdYZXBLVVdINHNPV3VfbXFSUEhIX1NEVlp6bmdBUDkyanNYLVJIUUxBanlQc3d3WHo4b1ZodTJyZGFuTlBOSHFtSUhXcjFnY3o2V2VwblFyZm9ZR1JfQkFfTTl6MU5vNG53dGh0VEtueHo4MXRsM1VVdTc3VklwdGlUcWhRY0ppSFFCejJJVDNpdmVzM2djVjZLVVFjaWRGYzl0dUNJNkxUVWxZONIB2gFBVV95cUxOdWxvRUFwNldOUFZrVHRUenVJMGVuSl80LW5Lcjc1MTVPdjN2QTVoa1oya3hHYVUzRmY0c09VcFUwYXVrT0RoeU9ZNHNCMTBWdjdEM1lBUEtsbTU4SEZrYlphby1BOVJqR0pSSl9KUkhoZUxuZ19oWm9IMW5mMzdiZ1B3NWtjNzRGZGhpM2Rnci04WG9PWjJaMm83N0w4bW1ZenFueDUtYXFxX0lvaW01SW1VWjd1dkZBWHVCR0MtbDdqNXBzVjBjMjFkSWlUb1FCMXEwdzA4ak8zQQ?oc=5",
+   "date": "2026-11-14T08:00:00.000Z",
+   "source": "The Times of India",
+   "tags": [],
+   "via": "gnews",
+   "id": "1d1e3e4b09aeaf0b"
   },
   {
    "title": "NRI Property Purchase with Home Loan: TDS and Bank Disbursement Guide",
@@ -1185,15 +1269,6 @@
    ],
    "via": "gnews",
    "id": "96467ee06473b953"
-  },
-  {
-   "title": "Global investment, NRI affairs dept to rope in external agency",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOYjVmZVdJN3k2Z1VxVHIzeWhzYzNCVkFIU2hDMFlOdzJ3cjB5THoyRHdYZXBLVVdINHNPV3VfbXFSUEhIX1NEVlp6bmdBUDkyanNYLVJIUUxBanlQc3d3WHo4b1ZodTJyZGFuTlBOSHFtSUhXcjFnY3o2V2VwblFyZm9ZR1JfQkFfTTl6MU5vNG53dGh0VEtueHo4MXRsM1VVdTc3VklwdGlUcWhRY0ppSFFCejJJVDNpdmVzM2djVjZLVVFjaWRGYzl0dUNJNkxUVWxZONIB2gFBVV95cUxOdWxvRUFwNldOUFZrVHRUenVJMGVuSl80LW5Lcjc1MTVPdjN2QTVoa1oya3hHYVUzRmY0c09VcFUwYXVrT0RoeU9ZNHNCMTBWdjdEM1lBUEtsbTU4SEZrYlphby1BOVJqR0pSSl9KUkhoZUxuZ19oWm9IMW5mMzdiZ1B3NWtjNzRGZGhpM2Rnci04WG9PWjJaMm83N0w4bW1ZenFueDUtYXFxX0lvaW01SW1VWjd1dkZBWHVCR0MtbDdqNXBzVjBjMjFkSWlUb1FCMXEwdzA4ak8zQQ?oc=5",
-   "date": "2026-11-14T08:00:00.000Z",
-   "source": "The Times of India",
-   "tags": [],
-   "via": "gnews",
-   "id": "1d1e3e4b09aeaf0b"
   },
   {
    "title": "NRIs Turn to Indian Real Estate Market After 2026 US Mid Term",
@@ -1291,6 +1366,17 @@
    "id": "d096afb4a9ef196f"
   },
   {
+   "title": "NRI Financial Planning: Banking Solutions for Managing Money in India",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNakxXYkZaNVZfaGE2ZXZWMm9ucGRYMzNfd0I1TnpReWNRb2RoR0tOZlFCZVVYWWJMWjZ0Wk84clRjMGwwcU5EWF9IbmtKUHBoT3RrR1RyRkh3V052aEkzZlRocGptZmgzakFKblQ0UHJNZzdHVTQ5RmcyMDJPUlAyYi1GSS1QOHZJd0lnM0NtLXluNVRyWEE2MGZJbGdsdkJ2?oc=5",
+   "date": "2026-11-11T08:00:00.000Z",
+   "source": "Northeast Now",
+   "tags": [
+    "banking"
+   ],
+   "via": "gnews",
+   "id": "1971ca5cc675111d"
+  },
+  {
    "title": "Can A Foreign Investor Transfer Shares In An Indian Company To Another Non-Resident Investor?",
    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOSFpEWlZuTFU0LVY0cjdMbGxTaWRXN1dBUVdXaU9DaVdIejNKeDlWQjM1X1k1OXdIaXpsRDZuN0UxTkwtaG1BSHY1M2dUY1c5RUprZ0taSV92bU1RYjVOTWFOYkxLZ3dHNmR6TXBDNHV5dEFJS3dnbm9iMWg0VExCeWU3T1VEc0Y4R2UycU9peWpCRzdWSTh1dFVOVi1ObTh2T051eUdIU2d1MWVPdWMzYzB1dlZBOFRKX2tlOXNEUHJUd0FJSmpFUmoyb3FGZzFmVUxVN2hBVHVDQ1M3WjZBZ0tiSzZvdnlNTTRTZA?oc=5",
    "date": "2026-11-11T08:00:00.000Z",
@@ -1300,18 +1386,6 @@
    ],
    "via": "gnews",
    "id": "1a5f622a6873e550"
-  },
-  {
-   "title": "NRI moved to Dubai and exercised Indian bank ESOPs worth Rs 1.56 crore: Know why ITAT ruled they are...",
-   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQSkpKa2JaZFRPM0RhUHpyNnhtMHBDdDdxYS1XUmEwZFRSbUpTdlcxU2dJQkxuR0hoZlUwYU8tUVd5dlRnQnJuRkJTU3R5OE4xQU01MkN5WWN6QzRPZV9kd2Y4WlNJUnFKclZaTVppcmxoVlpoaEYyU28zcE5xVEF2OXB6V192ZmJldVpuMVFfWWd2ZkFkNUdSdW0wQUpmODlIZW5vcWFyMHNSWENEYUpIVXEwX2pIQTU0UGZjc0I2ZUk4OWtYUWt5SnlEZTVFWm9QbWZZaHBBRGtBbm10emt5WEN3NDkwUkc4SkVlNXQ4MWd6VFVPRUc2dnIwVU1aOHFDaHRETWFxZGtSZTZReVBBU01CTUg4R01VUHfSAZ8CQVVfeXFMTkc2LVAwdVVMU21pU2VXYkgxdjVROUtwdTk3Qkl6QWxrN19yOXFMQTYzMVRrM3Z0a1l3WnQ4Y3pZXzFrbjRTYXhQcm5mSjFyYkJDN2x4WFBtblJnVVAxR0NrSGhyUnh2ckxrMVg2d1JyM1lxOVlBd1FqY3pUcFlTdXN0SFp6VG9RQ0VNQjUtYm90TTFzVFE4M3A3ZXFFNm1fMnRWdmZtaGQ2bWRtSkgyd01hY2cyTk14R1JiRWFZRjFMcUZBZkxlaVhDRERKSDVQd09NWk9fak5FRWIydUJKaVlBMGNBdV9weU1ZM1ZaNmF5VjBHLURwS1hxb3JYZlFsS2VYRkRPR05SQWN5b3BobEJvX01wYldfX0dJaDhvRFU?oc=5",
-   "date": "2026-11-10T08:00:00.000Z",
-   "source": "Moneycontrol.com",
-   "tags": [
-    "tax",
-    "uae"
-   ],
-   "via": "gnews",
-   "id": "3da502272fe70f4b"
   },
   {
    "title": "GIFT City Plans ₹1,500 Crore Makeover, Eyes Dubai-Style Nightlife And Entertainment",
@@ -1324,6 +1398,18 @@
    ],
    "via": "gnews",
    "id": "c69e1fed05b47dc4"
+  },
+  {
+   "title": "NRI moved to Dubai and exercised Indian bank ESOPs worth Rs 1.56 crore: Know why ITAT ruled they are...",
+   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQSkpKa2JaZFRPM0RhUHpyNnhtMHBDdDdxYS1XUmEwZFRSbUpTdlcxU2dJQkxuR0hoZlUwYU8tUVd5dlRnQnJuRkJTU3R5OE4xQU01MkN5WWN6QzRPZV9kd2Y4WlNJUnFKclZaTVppcmxoVlpoaEYyU28zcE5xVEF2OXB6V192ZmJldVpuMVFfWWd2ZkFkNUdSdW0wQUpmODlIZW5vcWFyMHNSWENEYUpIVXEwX2pIQTU0UGZjc0I2ZUk4OWtYUWt5SnlEZTVFWm9QbWZZaHBBRGtBbm10emt5WEN3NDkwUkc4SkVlNXQ4MWd6VFVPRUc2dnIwVU1aOHFDaHRETWFxZGtSZTZReVBBU01CTUg4R01VUHfSAZ8CQVVfeXFMTkc2LVAwdVVMU21pU2VXYkgxdjVROUtwdTk3Qkl6QWxrN19yOXFMQTYzMVRrM3Z0a1l3WnQ4Y3pZXzFrbjRTYXhQcm5mSjFyYkJDN2x4WFBtblJnVVAxR0NrSGhyUnh2ckxrMVg2d1JyM1lxOVlBd1FqY3pUcFlTdXN0SFp6VG9RQ0VNQjUtYm90TTFzVFE4M3A3ZXFFNm1fMnRWdmZtaGQ2bWRtSkgyd01hY2cyTk14R1JiRWFZRjFMcUZBZkxlaVhDRERKSDVQd09NWk9fak5FRWIydUJKaVlBMGNBdV9weU1ZM1ZaNmF5VjBHLURwS1hxb3JYZlFsS2VYRkRPR05SQWN5b3BobEJvX01wYldfX0dJaDhvRFU?oc=5",
+   "date": "2026-11-10T08:00:00.000Z",
+   "source": "Moneycontrol.com",
+   "tags": [
+    "tax",
+    "uae"
+   ],
+   "via": "gnews",
+   "id": "3da502272fe70f4b"
   },
   {
    "title": "Top Legal Developments [2-8 Nov 2026]: OBC creamy layer Criteria, green crackers, OCI Card holder deportation, bonded labour; and more",
@@ -1385,22 +1471,11 @@
    "source": "cfo.economictimes.indiatimes.com",
    "tags": [
     "kyc",
-    "regulator",
-    "mf"
+    "mf",
+    "regulator"
    ],
    "via": "gnews",
    "id": "bc955143d08b6bf8"
-  },
-  {
-   "title": "OCI’s uneasy journey: From ‘welcome home’ to Modi govt’s card of leverage",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOM0o0UG5ha2p1b01LWm1nSjF1MENsajlnYnZwbm9GTkJ5TXlBUzdhZlBSM3BJdS1LNFhnV0NWWnhiVEhzejZycTdrSnhrMmt5UDg2OU5OLURxbmw4NHRDQVdvVHVveV95U3lqcGlsUG9JeWZVT0MzejZ4cm5HTXpnbnRiNTNmd3EwTHdUVnNfUnpNNThMYUtyYTJULUlKX000Qmo3VGxKSUotdFRlTXpn0gG0AUFVX3lxTE0xY2RSTVE0dTdJcVhFeEVPM0twV0JvaVkzQzJ1YklCNHBGNGlZa3Z3c3VaVGpNVXlCT0V2THhic2tVSEhra1pyb2ZHQS1fYWFsNUJqYkpTSU5zVTNRTURiajJueGRKU1NlWFo0eEZHd1FUS2hMSnhFaEltVlBfRkYyRkMwNUpHSXcyR1hBcW9USWZFWko0WFZtMW5zTVRGX05RMmhKdkRibFJtOTFiNDlQeGVaMA?oc=5",
-   "date": "2026-11-06T08:00:00.000Z",
-   "source": "ThePrint",
-   "tags": [
-    "oci"
-   ],
-   "via": "gnews",
-   "id": "e9c0663a099025cd"
   },
   {
    "title": "Remittances And $119.2B In NRI Deposits Cushion India's Oil Bill, But The Deposits Must Be Repaid",
@@ -1437,6 +1512,17 @@
    "id": "f2e1823f1a04f02d"
   },
   {
+   "title": "OCI’s uneasy journey: From ‘welcome home’ to Modi govt’s card of leverage",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOM0o0UG5ha2p1b01LWm1nSjF1MENsajlnYnZwbm9GTkJ5TXlBUzdhZlBSM3BJdS1LNFhnV0NWWnhiVEhzejZycTdrSnhrMmt5UDg2OU5OLURxbmw4NHRDQVdvVHVveV95U3lqcGlsUG9JeWZVT0MzejZ4cm5HTXpnbnRiNTNmd3EwTHdUVnNfUnpNNThMYUtyYTJULUlKX000Qmo3VGxKSUotdFRlTXpn0gG0AUFVX3lxTE0xY2RSTVE0dTdJcVhFeEVPM0twV0JvaVkzQzJ1YklCNHBGNGlZa3Z3c3VaVGpNVXlCT0V2THhic2tVSEhra1pyb2ZHQS1fYWFsNUJqYkpTSU5zVTNRTURiajJueGRKU1NlWFo0eEZHd1FUS2hMSnhFaEltVlBfRkYyRkMwNUpHSXcyR1hBcW9USWZFWko0WFZtMW5zTVRGX05RMmhKdkRibFJtOTFiNDlQeGVaMA?oc=5",
+   "date": "2026-11-06T08:00:00.000Z",
+   "source": "ThePrint",
+   "tags": [
+    "oci"
+   ],
+   "via": "gnews",
+   "id": "e9c0663a099025cd"
+  },
+  {
    "title": "War bites Dubai realty, drives interest of NRIs in Ahmedabad and GIFT City",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVGNaLUd4blVLQ2xpYkJpN1VqemtGQXhrS3ZiRlZiZ19wR05GakdKa2ozUUZiODIydEtMUG84Q0Npa3c3eERtWWtFOWw4QkhQc190Z2ZaVjdhaGZ5MDd5UnFLTUZiTFdTc0xlZVZmNzk4NjJ1eGFjcjhHS1h3Yi1SdVo4VEgtRHJ6S3o4dV9tdHAzeGROMHZ6RGY2cEYtU1J1NUU5M2hlcnVCYzN1b2tJcHd6Zm8?oc=5",
    "date": "2026-11-06T08:00:00.000Z",
@@ -1447,19 +1533,6 @@
    ],
    "via": "gnews",
    "id": "9ea96153b5f2a93c"
-  },
-  {
-   "title": "SEBI Eases KYC Rules For NRIs, OCIs And Foreign Nationals",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObU44cS1RTDNBcWk4Uzd6OEJXd0JNNDdFZ3lWWWdka0ZQVXZ3ejd5Qzh3eGlGLS01OEFvRmlHZW51bTNCTFN1bG9XN2VrbEJaRHRoUGI5TlhHem9uRnBLZndET3h1S2d3bkJVdVUyb0ZWNVIxdHVUSVlQRldYa01zLWtTYnV1MUROQmc2SlZkZHVoT3BpTzlhdnNlVEpVblJLQmZjLThHTEgtLUcxNmxB?oc=5",
-   "date": "2026-11-05T08:00:00.000Z",
-   "source": "Kotak Neo",
-   "tags": [
-    "kyc",
-    "regulator",
-    "tax"
-   ],
-   "via": "gnews",
-   "id": "8afe7eb5818c28a2"
   },
   {
    "title": "SEBI Lets NRIs, OCIs Complete KYC Digitally From Abroad",
@@ -1485,6 +1558,18 @@
    ],
    "via": "gnews",
    "id": "61f339f7192a7d29"
+  },
+  {
+   "title": "Overseas Indians, Foreign Nationals Can Complete Digital KYC Without Travelling To India: Sebi",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdjJUZ1N6cTBEUFRMc3Yya2R1Zy1mNVllcFI2MjJtejdzRWJyYUlVZzJBZDQ2VDlTSTNKWlZvMHR4alBzNFRRTkdpSTlybjdWUk85SDMwVGxZV0dDN0RpVF84ZzJPNy11WkRyY1RLekFuT1VqeWN2dWNLTk5NTldwQjN2NXZ1NnFSMkphNDVUM0RDdTlHUm92SU1PNXJDcUx6T2d0c3lELU3SAbYBQVVfeXFMTl9DMzVyS09ySV94UE9seDVrYTRBMmJZRXB3UlRLSzNUVTNFblBiMnM2SGhncmUwclZEUEVVemdfaWJHVmpZdE1nVjFUMXp4Um1LLU9OeEJPZTVJTTZIOHEzeUEzWlBCR2VYNUdrUlo1eFhseloxbV9QNldNMGx0dWo5ZmQzaVdmMzQ1SDI3M1k5cVl2QmZoclByTjNYVzJpeDQ5aGU0cjFVSnB5U2twcDZkSlRSMVE?oc=5",
+   "date": "2026-11-05T08:00:00.000Z",
+   "source": "Outlook Money",
+   "tags": [
+    "kyc",
+    "regulator"
+   ],
+   "via": "gnews",
+   "id": "251a2415892d0e8e"
   },
   {
    "title": "Sebi eases digital KYC rules for NRIs and foreign investors",
@@ -1523,6 +1608,30 @@
    ],
    "via": "gnews",
    "id": "63a0fcc77e856b52"
+  },
+  {
+   "title": "NRI devotee dies of heart attack while climbing Srivari Mettu",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNS3FpSTNfTUg4dGNxWnNjR2I2M2Fsc0pIRnltc2VHNTA3LWd6SUpvVDJHM2xhVmNGTkk5V1UxWWVPUGpnYjRSV3kzc2lvVzJ2OHNiZUZKWnpjaEZXaHZ2dDZfbEVMam85SVdnTTJsLURudjdRUWhick9TMDNNVkFkUXBlNEhzd2hGUGFEVFRoWktKeHdqMno5eENaTGhodERJRHpNSFpjU3FaR1ZuRWJPNUVCUGtSTm53a2FqbdIBwgFBVV95cUxPeURrSElBWXItcHE2bjYyejNzUWUxc09uTTFUTzJOVzJOUnp0VWlhcUY3bEJOVDRScEJQVXZGazh4VXMxdEJIWTF6SnM2Zk5CNGNCVHhWd1dwYTJ1a1prYmpNNzhHZnYwd3ZtU1owdGY2MktfajNqYWdkYWNIOHl4MDE4Y3Q0ZlJFRk1tZ1FLQnczQWpNamxMR3A5WDlhLU1sMTNPQ0JfdENIM3NaTTJPMlpWZXNlanVQTEFoOURnbUxJQQ?oc=5",
+   "date": "2026-11-05T08:00:00.000Z",
+   "source": "The Hans India",
+   "tags": [
+    "us"
+   ],
+   "via": "gnews",
+   "id": "f728497de90848be"
+  },
+  {
+   "title": "SEBI Eases KYC Rules For NRIs, OCIs And Foreign Nationals",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObU44cS1RTDNBcWk4Uzd6OEJXd0JNNDdFZ3lWWWdka0ZQVXZ3ejd5Qzh3eGlGLS01OEFvRmlHZW51bTNCTFN1bG9XN2VrbEJaRHRoUGI5TlhHem9uRnBLZndET3h1S2d3bkJVdVUyb0ZWNVIxdHVUSVlQRldYa01zLWtTYnV1MUROQmc2SlZkZHVoT3BpTzlhdnNlVEpVblJLQmZjLThHTEgtLUcxNmxB?oc=5",
+   "date": "2026-11-05T08:00:00.000Z",
+   "source": "Kotak Neo",
+   "tags": [
+    "kyc",
+    "regulator",
+    "tax"
+   ],
+   "via": "gnews",
+   "id": "8afe7eb5818c28a2"
   },
   {
    "title": "Why Nithin Kamath believes NRI investing in India has become easier than ever",
@@ -1580,13 +1689,26 @@
    "date": "2026-11-04T08:00:00.000Z",
    "source": "ANI News",
    "tags": [
+    "mf",
     "tax",
     "banking",
-    "uk",
-    "mf"
+    "uk"
    ],
    "via": "gnews",
    "id": "1d8f3355088902b5"
+  },
+  {
+   "title": "Sebi eases digital KYC rules for NRIs, foreign nationals from December 3",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTk1pZ3RUMHFzVlNTbExKcWxYY1kxMVFlclNUVzVuR2xwNXE1cGxvMi00RHhYOGhpYko1SXZjOEdnQzl3ZDVfRDhBcXI4alhOeUUwblBoMU4xN3gtdzdFRlBEUHZORHZBZjJKX0NrS2x0TkN6ZmhHQWpuMmxMejVCYUVwSm1saXJnbERsTXd0bkVacE5KZm1tRHRrS1hXU2FDTjFQME5HQ0VDOFVfSHlXYWZsODF4MWlNY2JfQTI5dmZXd3M3ekp1WjgyMEV3bWpOQ28yVdIB2gFBVV95cUxPa3dSeFM3NFU2NDZfM1dzUU9Ib1lZQ2FKNnl4eUF4RWk5RXFJX2RXaE5WZDFoV3JUc0kxc01kRHphNG0zYk1vVkF1a3pjM09kQ0tPZ3F2dHBKZmUtdkt3NUhHaHNESnVNWU9meHhjSjF6bldUYjZEMUNVMTlXSEp6ZkhCdGNIaXktT3l5VkxyaURQVGtHcEd4ZGVTRjFYTEItN1Z6Tjd3UE9RMUk1S2JobWNjTDlyUUtoZ3ZvZ0hmakg1NkEzbnZfTWVoeVVIRWpHc3Y4Ynd2VjFuZw?oc=5",
+   "date": "2026-11-04T08:00:00.000Z",
+   "source": "Business Standard",
+   "tags": [
+    "mf",
+    "kyc",
+    "regulator"
+   ],
+   "via": "gnews",
+   "id": "039e0284e101570d"
   },
   {
    "title": "SEBI eases KYC rules for NRIs, OCIs; digital onboarding allowed from December 3",
@@ -1616,18 +1738,6 @@
    "id": "6dd9e13623802772"
   },
   {
-   "title": "Sebi eases digital KYC rules for NRIs, foreigners",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYlVZUkp5a2FHSWJtRUl0d0NoQndOUjJzZ3p6S1VHemNHOEw5bGpZYnBCRTVhajViV1dmRnBJR3p2NzNHRC01SEdJNXdlZkE0LURrcW5oVThvQ3FXQUJUUjA3cE0tTEZ5Tm1QMzFNQ3FPcmdwcVFBOEVHQVZfRldDZ2ZTd1JyOTFFeUxxSjNETXpwMXlQOUVYLVZDMEc1bEVMT21NQdIBsgFBVV95cUxOeThJQlR4VHZtdUxIWkxuTFBEYkh2ZFhWdDBkR1NPQW5QaUlEZV9zVGRXWEFNMDJPcmVielVhd01YMnR6S0t6bDg0NS1LMEhWaFVoQVdNTUJlYVlwY0dlYXZMM2V0UGlVazJzOGt5eHlpX29lTlRhREVPbmI3STV4SUJPSmlyOXR5QVV1bEZWeDAtMm90S1pVbElvajAwbVI0dGgyeFljMFRTd201QUd1U3ln?oc=5",
-   "date": "2026-11-04T08:00:00.000Z",
-   "source": "The New Indian Express",
-   "tags": [
-    "kyc",
-    "regulator"
-   ],
-   "via": "gnews",
-   "id": "bd7cf65726bf1291"
-  },
-  {
    "title": "SEBI eases KYC norms for NRIs, overseas citizens; allows digital onboarding from abroad",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWUlmNTlkZEZ0dVBTazJmUWk1dHAwcVk4RnBMeV9qeUNYLWg2NG90MHZiSTNhck1OM3BDclZQQmxDbzZuUVBmVzBBRWRLdnYzMXhiZlNDdVdNWlFZaTF6a285ZkNuQnU2T0p6Q3Qwb1k1OThyTUFCaERmRGhIVzFWcmt6MGZLdlo3bTE3YVdVaVpqVGZkUThRLTZ5UkRMVV9VR2c5M2lhRmgzYi1NdkFQNNIBtwFBVV95cUxNRGJoOUg4RjdvNzZyTlZSLS1kTXEtb0lqQmhLRk5qWVJYR3VXaWdzTjd4LXJoZWZJM05zVmF6di1EcjR3Q1drcFRUeUo4SnEtZWhVQy16RXY0aDZjRDVYczM5bVBmY1U1ZWlZSlpiN054LUktb1ZHR2swM3pTb1VoU2ZNSXRodnRkbEczdGpPdU1FRzh3RHRLd2UydDZuV0FVQ0VWQ21reTNIeG01blQ0NjZWZ09YdG8?oc=5",
    "date": "2026-11-04T08:00:00.000Z",
@@ -1639,6 +1749,18 @@
    ],
    "via": "gnews",
    "id": "0770bc325e6b37f7"
+  },
+  {
+   "title": "Sebi eases digital KYC rules for NRIs, foreigners",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYlVZUkp5a2FHSWJtRUl0d0NoQndOUjJzZ3p6S1VHemNHOEw5bGpZYnBCRTVhajViV1dmRnBJR3p2NzNHRC01SEdJNXdlZkE0LURrcW5oVThvQ3FXQUJUUjA3cE0tTEZ5Tm1QMzFNQ3FPcmdwcVFBOEVHQVZfRldDZ2ZTd1JyOTFFeUxxSjNETXpwMXlQOUVYLVZDMEc1bEVMT21NQdIBsgFBVV95cUxOeThJQlR4VHZtdUxIWkxuTFBEYkh2ZFhWdDBkR1NPQW5QaUlEZV9zVGRXWEFNMDJPcmVielVhd01YMnR6S0t6bDg0NS1LMEhWaFVoQVdNTUJlYVlwY0dlYXZMM2V0UGlVazJzOGt5eHlpX29lTlRhREVPbmI3STV4SUJPSmlyOXR5QVV1bEZWeDAtMm90S1pVbElvajAwbVI0dGgyeFljMFRTd201QUd1U3ln?oc=5",
+   "date": "2026-11-04T08:00:00.000Z",
+   "source": "The New Indian Express",
+   "tags": [
+    "kyc",
+    "regulator"
+   ],
+   "via": "gnews",
+   "id": "bd7cf65726bf1291"
   },
   {
    "title": "SEBI Relaxes Digital KYC Rules for NRIs, OCIs and Foreign Nationals From 3 December 2026",
@@ -1653,19 +1775,6 @@
    "id": "ac79815b9a820e16"
   },
   {
-   "title": "Sebi eases digital KYC rules for NRIs, foreign nationals from December 3",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTk1pZ3RUMHFzVlNTbExKcWxYY1kxMVFlclNUVzVuR2xwNXE1cGxvMi00RHhYOGhpYko1SXZjOEdnQzl3ZDVfRDhBcXI4alhOeUUwblBoMU4xN3gtdzdFRlBEUHZORHZBZjJKX0NrS2x0TkN6ZmhHQWpuMmxMejVCYUVwSm1saXJnbERsTXd0bkVacE5KZm1tRHRrS1hXU2FDTjFQME5HQ0VDOFVfSHlXYWZsODF4MWlNY2JfQTI5dmZXd3M3ekp1WjgyMEV3bWpOQ28yVdIB2gFBVV95cUxPa3dSeFM3NFU2NDZfM1dzUU9Ib1lZQ2FKNnl4eUF4RWk5RXFJX2RXaE5WZDFoV3JUc0kxc01kRHphNG0zYk1vVkF1a3pjM09kQ0tPZ3F2dHBKZmUtdkt3NUhHaHNESnVNWU9meHhjSjF6bldUYjZEMUNVMTlXSEp6ZkhCdGNIaXktT3l5VkxyaURQVGtHcEd4ZGVTRjFYTEItN1Z6Tjd3UE9RMUk1S2JobWNjTDlyUUtoZ3ZvZ0hmakg1NkEzbnZfTWVoeVVIRWpHc3Y4Ynd2VjFuZw?oc=5",
-   "date": "2026-11-04T08:00:00.000Z",
-   "source": "Business Standard",
-   "tags": [
-    "kyc",
-    "regulator",
-    "mf"
-   ],
-   "via": "gnews",
-   "id": "039e0284e101570d"
-  },
-  {
    "title": "SEBI Eases KYC Norms For NRIs, OCIs And Foreign Nationals From FATF-Compliant Countries",
    "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOSldxZW1fQ3BkMDNMVDFsQmVRRUIyYVVZUFBOX2laVnlHT1FfZ3QtZlBhM3I2UXowYUZzbXNmNF95QlZROFJRQUZtS0lqcGdYNWJwTlNnOFREa0Q2aHUyRFZ4Y3RHUDh2aWZvR1FsSzd4TEZQN0h0Q1QtYU1ERXF5ajJfNFdNMnZXelM2Y08zbm0tNERVckN4UVVkaTBwXzJiRGt5WE84ZjVSY0tPa3lraFpSYW1hU1EyTUVOQXdLM3lucVhsODJLQzZGb2ltMlUxRzdCQi11T2k0M3NuNGdJNHpvQmFqdFI3TlFfTzM4TU1JOEZwZW16TkJlM3QtSWEy0gGGAkFVX3lxTE1HTFNjdk80emlZYTQzWUxZal9fUWZLVGNQRE5BNXZwS3NvdVhib2VVckdRYWlIMnBVWmVCYjg0aXpGMm5RLWRhUHp6TnY3RXVBZTd2RTJYbUNMUHhRMFVZb2ZJck94UXFVSnR5eHZtV0RhU3dVUmZaQU0tVXJ6b2k5Yk9NSlN0blNfMzlkTXFuRlZ5c0w0TVdQdzFkRkRzTEJxOVNyOHUyd2dCclN2dnVTUnpYQ0pBcEljUWJUWG5ldUxpb1A5NHM1TF9DNzVQRjhmdGF3eURncHJxcFJZYUdtekFVSEswU2RVZWZXRlNLZEltOFA5QUp3Yk9CNlZpZVJXemFaN1E?oc=5",
    "date": "2026-11-04T08:00:00.000Z",
@@ -1676,6 +1785,19 @@
    ],
    "via": "gnews",
    "id": "8d2d3bb59d2940cc"
+  },
+  {
+   "title": "SEBI KYC Rules for NRIs Eased: Digital Onboarding Rules",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYzhpUFpQUnNLbHBJSFctSVJVR084TXFqTE9GQi1kN0o4WFJaNzBCb05sVUdSaXpaa21tRWJsT0cxc29LazRxVWR4R2ZxSkkzcUlnaUxGZ0VXY1lsWHFnU3h1eGE1V29ESkJfb3VITTVUYkxHbEl6Q3VEUVllUW5yX3ROSEdrRVdaeU5hQXRRUmxFQ0RyY1NaWmxQRzlJa1NQV3RpOFFnNmc?oc=5",
+   "date": "2026-11-04T08:00:00.000Z",
+   "source": "Univest",
+   "tags": [
+    "kyc",
+    "regulator",
+    "mf"
+   ],
+   "via": "gnews",
+   "id": "8e22454988f9cd00"
   },
   {
    "title": "SEBI relaxes KYC rules for NRIs, OCIs: Can overseas investors now onboard digitally from abroad? Decoded",
@@ -1692,6 +1814,17 @@
    "id": "7c65f75cb3fafcdd"
   },
   {
+   "title": "Belong: How Ankur Choudhary Is Building a Digital Financial Platform for Global Indians",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdUpFZ1NDd3ZjRGZYZFRnTWl3Z1pDRG5qMGE1ZkE2NTZNXzF5SWRQeDJCdHBpYnY3X19QdkdtQjNwM0wyWkxGbXRmR0ZTQk5keWRScHdLN05ieE51UlZWMlQzdWpYcldOQUppdTZmMGZIY1dVUmdXUmx5TDZGQ3g2WkNXMld4MU8xTkgySTBQZ0szd0FnTXFaYWpUR2xRdExPTnRfbUVuTnJTY3k2b05nWDBQU2FhVUgxeTBkenVucE5wOEluS2R2dXFCNDZ6Zw?oc=5",
+   "date": "2026-11-04T08:00:00.000Z",
+   "source": "Indian Startup Times",
+   "tags": [
+    "gift"
+   ],
+   "via": "gnews",
+   "id": "07415696723cd036"
+  },
+  {
    "title": "Sebi eases KYC norms for NRIs, OCIs, allows digital onboarding from December 3",
    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSHdDRFNlbWVHeVJXMG51NnJsU0x0ZGhjTjkzRldpTXpld29CTFJSTEJCa0RmcDZaRVU3ZndBLTJxa2RjTU40NEx4a3dSdDNkUnNNQnFIelBONlRKaXhjbk9FcHNQODdYelZrWVdnNHZwNWdIdlJPdkNGdk93b3dRRHBSY1k2UG5lTUQwd2R1RElDdkJyNGxINTFqSTVtWDJ3RTRUVTdYeXkxYjdmQmNfQU04S3JINzlUQThrMmFSVWg2SzNrWDJ0ZXBXa1RBZ3E2SHFHWVVIc2l4bEZueXdldlZSVmHSAeoBQVVfeXFMT3hWTkpCeEgzVTRXemhoM1BVZG9ja0NkSkROMWxEYTROb29KVUhUb25TWkJDamFUQUlVYjQ5NXVNaFk2ZUF6d3VVTk15bFhCNWYxdl9wbU9NeGlkZEFWdm5kQU1DVFpKMlR5dGpiWVMzWTlLdWFYT1M3NW9YVkFReHlaQ1NXaVBJbmMtbjRzWGtPZUdMbDhDUE5BMVVod01iWmZFYjRZRHFycTlaUEhuaW10SzNhdktaRGJpamlkdGNYeVdCUm1uS0RZc1hYR0pFdldFMXBUWS1aNmJaU0Mtc3U1TGtCQ0hXb1dB?oc=5",
    "date": "2026-11-04T08:00:00.000Z",
@@ -1703,17 +1836,6 @@
    ],
    "via": "gnews",
    "id": "e4a7d3ea0d302cd8"
-  },
-  {
-   "title": "Belong: How Ankur Choudhary Is Building a Digital Financial Platform for Global Indians",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdUpFZ1NDd3ZjRGZYZFRnTWl3Z1pDRG5qMGE1ZkE2NTZNXzF5SWRQeDJCdHBpYnY3X19QdkdtQjNwM0wyWkxGbXRmR0ZTQk5keWRScHdLN05ieE51UlZWMlQzdWpYcldOQUppdTZmMGZIY1dVUmdXUmx5TDZGQ3g2WkNXMld4MU8xTkgySTBQZ0szd0FnTXFaYWpUR2xRdExPTnRfbUVuTnJTY3k2b05nWDBQU2FhVUgxeTBkenVucE5wOEluS2R2dXFCNDZ6Zw?oc=5",
-   "date": "2026-11-04T08:00:00.000Z",
-   "source": "Indian Startup Times",
-   "tags": [
-    "gift"
-   ],
-   "via": "gnews",
-   "id": "07415696723cd036"
   },
   {
    "title": "Bombay HC’s message to Imran Khan is disquieting",
@@ -1732,9 +1854,9 @@
    "date": "2026-11-03T08:00:00.000Z",
    "source": "India Briefing",
    "tags": [
-    "oci",
     "tax",
-    "uk"
+    "uk",
+    "oci"
    ],
    "via": "gnews",
    "id": "6b6e1fbe262a0930"
@@ -1745,8 +1867,8 @@
    "date": "2026-11-03T08:00:00.000Z",
    "source": "Moneycontrol.com",
    "tags": [
-    "tax",
-    "uae"
+    "uae",
+    "tax"
    ],
    "via": "gnews",
    "id": "5eaef45b6ddae8fb"
