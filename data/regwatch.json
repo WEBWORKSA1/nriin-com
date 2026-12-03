@@ -1,6 +1,195 @@
 {
- "updated": "2026-12-02T11:01:29.070Z",
+ "updated": "2026-12-03T15:10:18.609Z",
  "items": [
+  {
+   "title": "RBI to conduct 3-day Variable Rate Repo (VRR) auction under LAF on December 04, 2026",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64114",
+   "date": "2026-12-03T19:05:00.000Z",
+   "source": "RBI press releases",
+   "nri": false
+  },
+  {
+   "title": "RBI issues ‘Guidance on Regulatory Principles for Model Risk Management, 2026’",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64113",
+   "date": "2026-12-03T18:55:00.000Z",
+   "source": "RBI press releases",
+   "nri": false
+  },
+  {
+   "title": "Reserve Bank of India (Universal Banks – Licensing) Amendment Guidelines, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13774&Mode=0",
+   "date": "2026-12-03T18:35:00.000Z",
+   "source": "RBI notifications",
+   "nri": false
+  },
+  {
+   "title": "Risk Management and Inter-Bank Dealings - Foreign Exchange Risk Reserve (FERR) – Amendment",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13773&Mode=0",
+   "date": "2026-12-03T18:35:00.000Z",
+   "source": "RBI notifications",
+   "nri": true
+  },
+  {
+   "title": "RBI issues Reserve Bank of India (Universal Banks – Licensing) Amendment Guidelines, 2026 on Voluntary transition of Small Finance Banks to Universal Banks",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64112",
+   "date": "2026-12-03T18:35:00.000Z",
+   "source": "RBI press releases",
+   "nri": false
+  },
+  {
+   "title": "Exemption Order in the matter of Kirloskar Industries Limited",
+   "url": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/exemption_order_kil.pdf",
+   "date": "2026-12-03T15:10:18.541Z",
+   "source": "SEBI",
+   "nri": false
+  },
+  {
+   "title": "Exemption Order in the matter of Kirloskar Pneumatic Company Limited",
+   "url": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/exemption_order_kpcl.pdf",
+   "date": "2026-12-03T15:10:18.541Z",
+   "source": "SEBI",
+   "nri": false
+  },
+  {
+   "title": "Exemption Order in the matter of Kirloskar Ferrous Industries Limited",
+   "url": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/exemption_order_kfil.pdf",
+   "date": "2026-12-03T15:10:18.541Z",
+   "source": "SEBI",
+   "nri": false
+  },
+  {
+   "title": "Order in respect of Ms. Manju Shivkrishna Damani in the matter of Brightcom Group Limited",
+   "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/order-in-respect-of-ms-manju-shivkrishna-damani-in-the-matter-of-brightcom-group-limited_106050.html",
+   "date": "2026-12-03T15:10:18.541Z",
+   "source": "SEBI",
+   "nri": false
+  },
+  {
+   "title": "Exemption Order in the matter of Kirloskar Oil Engines Limited",
+   "url": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/exemption_order_koel.pdf",
+   "date": "2026-12-03T15:10:18.541Z",
+   "source": "SEBI",
+   "nri": false
+  },
+  {
+   "title": "General Remittance Order dated December 03, 2026 against Jalaj Agrawal (PAN: AUDPA0226H) in the matter of market manipulation using social media in the scrip of Moksh Ornaments Limited under RC No. 9304 of 2026",
+   "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-dated-december-03-2026-against-jalaj-agrawal-pan-audpa0226h-in-the-matter-of-market-manipulation-using-social-media-in-the-scrip-of-moksh-ornaments-limited-under-rc-no-93-_106046.html",
+   "date": "2026-12-03T15:10:18.541Z",
+   "source": "SEBI",
+   "nri": true
+  },
+  {
+   "title": "General Remittance Order dated December 03, 2026 against Manish Mishra (PAN: AMPPM6823L) and Aahuti Rasik Mistry (PAN: AMPPM6823L) jointly and severally in the matter of Sadhna Broadcast Limited under RC No. 9300 of 2026",
+   "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-dated-december-03-2026-against-manish-mishra-pan-amppm6823l-and-aahuti-rasik-mistry-pan-amppm6823l-jointly-and-severally-in-the-matter-of-sadhna-broadcast-limited-under-_106044.html",
+   "date": "2026-12-03T15:10:18.541Z",
+   "source": "SEBI",
+   "nri": true
+  },
+  {
+   "title": "Settlement Order in the matter of irregularities in the IPO of V-Marc India Limited",
+   "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-irregularities-in-the-ipo-of-v-marc-india-limited_106043.html",
+   "date": "2026-12-03T15:10:18.541Z",
+   "source": "SEBI",
+   "nri": false
+  },
+  {
+   "title": "Review of Framework related to exit offer in case of change in sponsor for REITs​",
+   "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/review-of-framework-related-to-exit-offer-in-case-of-change-in-sponsor-for-reits-_84390.html",
+   "date": "2026-12-03T15:10:18.541Z",
+   "source": "SEBI",
+   "nri": false
+  },
+  {
+   "title": "Review of threshold for unitholder approval for conversion of Private Listed InvIT into Public InvIT and Review of Framework related to exit offer in case of change in sponsor for InvITs",
+   "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/review-of-threshold-for-unitholder-approval-for-conversion-of-private-listed-invit-into-public-invit-and-review-of-framework-related-to-exit-offer-in-case-of-change-in-sponsor-for-invits_84285.html",
+   "date": "2026-12-03T15:10:18.541Z",
+   "source": "SEBI",
+   "nri": false
+  },
+  {
+   "title": "Additional measures to strengthen Business Continuity Plan (BCP) and Disaster Recovery (DR) of Market Infrastructure Institutions (MIIs)",
+   "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/additional-measures-to-strengthen-business-continuity-plan-bcp-and-disaster-recovery-dr-of-market-infrastructure-institutions-miis-_83903.html",
+   "date": "2026-12-03T15:10:18.541Z",
+   "source": "SEBI",
+   "nri": false
+  },
+  {
+   "title": "Advisory regarding Investment in Unregulated Products, including Foreign Securities",
+   "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/advisory-regarding-investment-in-unregulated-products-including-foreign-securities_106036.html",
+   "date": "2026-12-03T15:10:18.541Z",
+   "source": "SEBI",
+   "nri": true
+  },
+  {
+   "title": "Notice of attachment of Demt account dated December 02, 2026 issued under RC 9324 of 2026 drawn against Rushabh Pradeep Shroff (PAN: ATZPS8741C)",
+   "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-demt-account-dated-december-02-2026-issued-under-rc-9324-of-2026-drawn-against-rushabh-pradeep-shroff-pan-atzps8741c-_106033.html",
+   "date": "2026-12-03T15:10:18.541Z",
+   "source": "SEBI",
+   "nri": false
+  },
+  {
+   "title": "Notice of attachment of Bank account dated December 02, 2026 issued under RC 9324 of 2026 drawn against Rushabh Pradeep Shroff (PAN: ATZPS8741C)",
+   "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-bank-account-dated-december-02-2026-issued-under-rc-9324-of-2026-drawn-against-rushabh-pradeep-shroff-pan-atzps8741c-_106031.html",
+   "date": "2026-12-03T15:10:18.541Z",
+   "source": "SEBI",
+   "nri": false
+  },
+  {
+   "title": "Appeal No. 7170 of 2026 filed by Ashok Kumar Jain",
+   "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7170-of-2026-filed-by-ashok-kumar-jain_82621.html",
+   "date": "2026-12-03T15:10:18.541Z",
+   "source": "SEBI",
+   "nri": false
+  },
+  {
+   "title": "Transparency in Cross-border and FX Transactions: Disclosure by ADs",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64111",
+   "date": "2026-12-03T12:15:00.000Z",
+   "source": "RBI press releases",
+   "nri": false
+  },
+  {
+   "title": "Underwriting Auction for sale of Government Securities for ₹36,000 crore on December 04, 2026",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64110",
+   "date": "2026-12-03T11:35:00.000Z",
+   "source": "RBI press releases",
+   "nri": false
+  },
+  {
+   "title": "Result of the Overnight Variable Rate Repo (VRR) auction held on December 03, 2026",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64109",
+   "date": "2026-12-03T10:20:00.000Z",
+   "source": "RBI press releases",
+   "nri": false
+  },
+  {
+   "title": "Money Market Operations as on December 02, 2026",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64108",
+   "date": "2026-12-03T09:00:00.000Z",
+   "source": "RBI press releases",
+   "nri": false
+  },
+  {
+   "title": "RBI invites public comments on the Draft “Reserve Bank of India (Treatment of Wilful Defaulters and Large Defaulters) Directions, 2026”",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64107",
+   "date": "2026-12-02T19:55:00.000Z",
+   "source": "RBI press releases",
+   "nri": false
+  },
+  {
+   "title": "RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on December 03, 2026",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64106",
+   "date": "2026-12-02T19:05:00.000Z",
+   "source": "RBI press releases",
+   "nri": false
+  },
+  {
+   "title": "RBI invites public comments on the draft Amendment Directions for review of deposit acceptance norms for NBFCs and HFCs",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64105",
+   "date": "2026-12-02T19:00:00.000Z",
+   "source": "RBI press releases",
+   "nri": false
+  },
   {
    "title": "Treasury Bills: Full Auction Result",
    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64103",
@@ -229,195 +418,6 @@
    "title": "Release Order dated November 27, 2026 issued under RC No. 9320 of 2026 drawn against Satyen Bhupendra Dalal (PAN: AACPD0426F) in the matter of Veerkrupa Jewellers Limited.",
    "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/release-order-dated-november-27-2026-issued-under-rc-no-9320-of-2026-drawn-against-satyen-bhupendra-dalal-pan-aacpd0426f-in-the-matter-of-veerkrupa-jewellers-limited-_105976.html",
    "date": "2026-12-01T02:42:11.992Z",
-   "source": "SEBI",
-   "nri": false
-  },
-  {
-   "title": "Order in respect of Raj Kumar Yadav in the matter of M/s Real Sunshine Corp Limited",
-   "url": "https://www.sebi.gov.in/enforcement/orders/nov-2026/order-in-respect-of-raj-kumar-yadav-in-the-matter-of-m-s-real-sunshine-corp-limited_105972.html",
-   "date": "2026-12-01T02:42:11.992Z",
-   "source": "SEBI",
-   "nri": false
-  },
-  {
-   "title": "SEBI Order for Compliance – General Remittance Order dated 27.11.2026 in Recovery Certificate No. 2862 of 2020 issued against Rohini Popatlal Parikh in the matter of Kushal Tradelink Ltd.",
-   "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/sebi-order-for-compliance-general-remittance-order-dated-27-11-2026-in-recovery-certificate-no-2862-of-2020-issued-against-rohini-popatlal-parikh-in-the-matter-of-kushal-tradelink-ltd-_105970.html",
-   "date": "2026-12-01T02:42:11.992Z",
-   "source": "SEBI",
-   "nri": true
-  },
-  {
-   "title": "RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on December 01, 2026",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64086",
-   "date": "2026-11-30T19:30:00.000Z",
-   "source": "RBI press releases",
-   "nri": false
-  },
-  {
-   "title": "Revision of Effective date of amalgamation of Indian branches of Emirates NBD Bank (P.J.S.C.) with RBL Bank Limited",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64085",
-   "date": "2026-11-30T18:40:00.000Z",
-   "source": "RBI press releases",
-   "nri": false
-  },
-  {
-   "title": "Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for premature redemption of SGB 2021-22 Series II due on December 01, 2026",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64084",
-   "date": "2026-11-30T18:05:00.000Z",
-   "source": "RBI press releases",
-   "nri": false
-  },
-  {
-   "title": "Auction of Government of India Dated Securities",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64083",
-   "date": "2026-11-30T18:00:00.000Z",
-   "source": "RBI press releases",
-   "nri": false
-  },
-  {
-   "title": "Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Guidelines, 2026",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13772&Mode=0",
-   "date": "2026-11-30T17:55:00.000Z",
-   "source": "RBI notifications",
-   "nri": false
-  },
-  {
-   "title": "Monthly Data on India’s International Trade in Services for the Month of October 2026",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64082",
-   "date": "2026-11-30T17:55:00.000Z",
-   "source": "RBI press releases",
-   "nri": false
-  },
-  {
-   "title": "RBI issues final Guidelines for ‘on tap’ Licensing of Urban Co-operative Banks",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64081",
-   "date": "2026-11-30T17:55:00.000Z",
-   "source": "RBI press releases",
-   "nri": false
-  },
-  {
-   "title": "Lending and Deposit Rates of Scheduled Commercial Banks – November 2026",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64080",
-   "date": "2026-11-30T17:35:00.000Z",
-   "source": "RBI press releases",
-   "nri": false
-  },
-  {
-   "title": "All-India House Price Index for Q2:2026-27",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64079",
-   "date": "2026-11-30T17:30:00.000Z",
-   "source": "RBI press releases",
-   "nri": false
-  },
-  {
-   "title": "Financial Action Task Force (FATF) High risk and other monitored jurisdictions – October 28-30, 2026",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64078",
-   "date": "2026-11-30T17:25:00.000Z",
-   "source": "RBI press releases",
-   "nri": false
-  },
-  {
-   "title": "Compliance with Hon’ble Supreme Court Order dated April 30, 2025 in the matter of Pragya Prasun and Ors. vs Union of India and Ors. (W.P.(C) 289 of 2024) and Amar Jain vs Union of India and Ors. (W.P.(C) 49 of 2025)",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13770&Mode=0",
-   "date": "2026-11-30T17:20:00.000Z",
-   "source": "RBI notifications",
-   "nri": false
-  },
-  {
-   "title": "Reserve Bank of India (Call, Notice and Term Money Markets) Directions, 2026",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13769&Mode=0",
-   "date": "2026-11-30T17:05:00.000Z",
-   "source": "RBI notifications",
-   "nri": false
-  },
-  {
-   "title": "Performance of Private Corporate Business Sector during Q2:2026-27",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64077",
-   "date": "2026-11-30T17:05:00.000Z",
-   "source": "RBI press releases",
-   "nri": false
-  },
-  {
-   "title": "RBI publishes Payment System Report, June 2026",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64069",
-   "date": "2026-11-30T11:55:00.000Z",
-   "source": "RBI press releases",
-   "nri": false
-  },
-  {
-   "title": "Result of the Second Overnight Variable Rate Repo (VRR) auction held on November 30, 2026",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64068",
-   "date": "2026-11-30T11:40:00.000Z",
-   "source": "RBI press releases",
-   "nri": false
-  },
-  {
-   "title": "Money Market Operations as on November 29, 2026",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64067",
-   "date": "2026-11-30T10:55:00.000Z",
-   "source": "RBI press releases",
-   "nri": false
-  },
-  {
-   "title": "Money Market Operations as on November 28, 2026",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64066",
-   "date": "2026-11-30T10:50:00.000Z",
-   "source": "RBI press releases",
-   "nri": false
-  },
-  {
-   "title": "RBI to conduct Second Overnight Variable Rate Repo (VRR) auction under LAF on November 30, 2026",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64065",
-   "date": "2026-11-30T10:25:00.000Z",
-   "source": "RBI press releases",
-   "nri": false
-  },
-  {
-   "title": "Result of the Overnight Variable Rate Repo (VRR) auction held on November 30, 2026",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64064",
-   "date": "2026-11-30T10:20:00.000Z",
-   "source": "RBI press releases",
-   "nri": false
-  },
-  {
-   "title": "Money Market Operations as on November 27, 2026",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64063",
-   "date": "2026-11-30T09:00:00.000Z",
-   "source": "RBI press releases",
-   "nri": false
-  },
-  {
-   "title": "Completion Order dated November 27, 2026 against Satyen Bhupendra Dalal (PAN: AACPD0426F) in the matter of Veerkrupa Jewellers Limited under RC No. 9320 of 2026",
-   "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/completion-order-dated-november-27-2026-against-satyen-bhupendra-dalal-pan-aacpd0426f-in-the-matter-of-veerkrupa-jewellers-limited-under-rc-no-9320-of-2026_105968.html",
-   "date": "2026-11-30T08:45:48.063Z",
-   "source": "SEBI",
-   "nri": false
-  },
-  {
-   "title": "Appeal No. 7167 of 2026 filed by Ravi",
-   "url": "https://www.sebi.gov.in/enforcement/orders/nov-2026/appeal-no-7167-of-2026-filed-by-ravi_103697.html",
-   "date": "2026-11-30T08:45:48.063Z",
-   "source": "SEBI",
-   "nri": false
-  },
-  {
-   "title": "SEBI Order for Compliance - General Remittance Order dated 26.11.2026 in Recovery Certificate No. 520 of 2014 issued against Suresh Hanswal in the matter of synchronized Trading by connected persons",
-   "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/sebi-order-for-compliance-general-remittance-order-dated-26-11-2026-in-recovery-certificate-no-520-of-2014-issued-against-suresh-hanswal-in-the-matter-of-synchronized-trading-by-connected-persons_105991.html",
-   "date": "2026-11-30T08:45:48.063Z",
-   "source": "SEBI",
-   "nri": true
-  },
-  {
-   "title": "Notices of Attachment of Bank and Post Office accounts and Demat Accounts and mutual Fund Folios with AP Nos. 15901 and 15902 of 2026 dated November 26, 2026 against Satyen Bhupendra Dalal (PAN: AACPD0426F) in the matter of Veerkrupa Jewellers Limited under RC No. 9320 of 2026",
-   "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/notices-of-attachment-of-bank-and-post-office-accounts-and-demat-accounts-and-mutual-fund-folios-with-ap-nos-15901-and-15902-of-2026-dated-november-26-2026-against-satyen-bhupendra-dalal-pan-aacpd-_105974.html",
-   "date": "2026-11-30T08:45:48.063Z",
-   "source": "SEBI",
-   "nri": false
-  },
-  {
-   "title": "Ex-Parte Interim Order in the matter of Le Lavoir Limited and Others",
-   "url": "https://www.sebi.gov.in/enforcement/orders/nov-2026/ex-parte-interim-order-in-the-matter-of-le-lavoir-limited-and-others_105966.html",
-   "date": "2026-11-30T08:45:48.063Z",
    "source": "SEBI",
    "nri": false
   }
